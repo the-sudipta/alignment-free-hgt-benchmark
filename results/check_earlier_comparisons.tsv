@@ -1,4 +1,4 @@
-dataset	method	result
+dataset	run	result
 bm_div005_r1	andi	equal
 bm_div005_r1	cdmaws	equal
 bm_div005_r1	cvtree	equal
