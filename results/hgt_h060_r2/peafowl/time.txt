@@ -1,0 +1,23 @@
+	Command being timed: "timeout -k 60 330m bash /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/bench/tools/bench_tools.sh peafowl /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/simulated/hgt_h060_r2/sequences.fasta /home/runner/work/_temp/out/results/hgt_h060_r2/peafowl"
+	User time (seconds): 5490.07
+	System time (seconds): 697.84
+	Percent of CPU this job got: 220%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 46:50.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5879416
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 490
+	Minor (reclaiming a frame) page faults: 29163823
+	Voluntary context switches: 1641852
+	Involuntary context switches: 591238
+	Swaps: 0
+	File system inputs: 101936
+	File system outputs: 83669440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
