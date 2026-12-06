@@ -1,0 +1,23 @@
+	Command being timed: "timeout -k 60 330m bash /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/bench/tools/bench_tools.sh multispam /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/real/real_streptococcus /home/runner/work/_temp/out/results/real_streptococcus/multispam"
+	User time (seconds): 4936.86
+	System time (seconds): 3.96
+	Percent of CPU this job got: 391%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 21:02.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3009988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 1129930
+	Voluntary context switches: 12314
+	Involuntary context switches: 643398
+	Swaps: 0
+	File system inputs: 688
+	File system outputs: 318456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

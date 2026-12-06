@@ -1,0 +1,1 @@
+exit 0; tree not comparable with the true tree, see comparison_error.txt

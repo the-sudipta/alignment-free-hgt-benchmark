@@ -359,3 +359,42 @@ hgt_hw040_r5	caster_site	done	66	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubunt
 hgt_hw040_r5	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
 hgt_hw040_r5	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
 hgt_hw040_r5	peafowl	done	2123	5742	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+real_neisseria	multispam	done	1303	3392	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+real_neisseria	andi	failed	30	419	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	cdmaws	done	126	3355	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	cvtree	done	4	58	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	fswm	failed	66	1266	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	jolytree	done	32	41	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	mash	done	1	42	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	mashtree	done	2	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	phylonium	failed	4	289	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	sans	done	18	1385	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	sans_tuned	done	17	971	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	skmer	done	5	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_neisseria	peafowl	done	7810	7549	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+real_staphylococcus	multispam	done	2949	3647	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	andi	failed	30	451	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	cdmaws	done	141	3788	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	cvtree	done	5	63	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	fswm	failed	173	1363	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	jolytree	done	34	41	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	mash	done	2	44	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	phylonium	failed	4	323	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	sans	done	19	1630	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	sans_tuned	done	21	1241	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	skmer	done	6	111	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	peafowl	done	11219	7954	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	multispam	done	1262	2939	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+real_streptococcus	andi	failed	23	383	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	cdmaws	done	126	3190	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	cvtree	done	3	53	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	fswm	failed	61	1097	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	jolytree	done	32	40	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	mash	done	1	33	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	mashtree	done	2	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	phylonium	failed	3	241	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	sans	done	15	1109	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	sans_tuned	done	14	834	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	skmer	done	5	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_streptococcus	peafowl	done	8053	7196	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1

@@ -1,0 +1,23 @@
+	Command being timed: "timeout -k 60 330m bash /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/bench/tools/bench_tools.sh sans /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/real/real_staphylococcus /home/runner/work/_temp/out/results/real_staphylococcus/sans_tuned 15"
+	User time (seconds): 58.51
+	System time (seconds): 4.01
+	Percent of CPU this job got: 293%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1271400
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 366053
+	Voluntary context switches: 152137
+	Involuntary context switches: 2053
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 306496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

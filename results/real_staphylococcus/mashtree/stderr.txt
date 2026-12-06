@@ -1,0 +1,76 @@
+mashtree: main: Found mash version 2 - /opt/bench/bin/mash
+mashtree: main: Temporary directory will be /tmp/MASHTREE.3FFGgz
+mashtree: main: mashtree on 30 files
+mashtree: mashSketch(TID1): This thread will work on 8 sketches
+mashtree: mashSketch(TID1): Working on file 1 out of 8
+mashtree: mashSketch(TID2): This thread will work on 8 sketches
+mashtree: mashSketch(TID2): Working on file 1 out of 8
+mashtree: mashSketch(TID3): This thread will work on 7 sketches
+mashtree: mashSketch(TID3): Working on file 1 out of 7
+mashtree: mashSketch(TID4): This thread will work on 7 sketches
+mashtree: mashSketch(TID4): Working on file 1 out of 7
+mashtree: mashSketch(TID1): Working on file 2 out of 8
+mashtree: mashSketch(TID2): Working on file 2 out of 8
+mashtree: mashSketch(TID3): Working on file 2 out of 7
+mashtree: mashSketch(TID4): Working on file 2 out of 7
+mashtree: mashSketch(TID1): Working on file 3 out of 8
+mashtree: mashSketch(TID2): Working on file 3 out of 8
+mashtree: mashSketch(TID4): Working on file 3 out of 7
+mashtree: mashSketch(TID3): Working on file 3 out of 7
+mashtree: mashSketch(TID1): Working on file 4 out of 8
+mashtree: mashSketch(TID2): Working on file 4 out of 8
+mashtree: mashSketch(TID4): Working on file 4 out of 7
+mashtree: mashSketch(TID3): Working on file 4 out of 7
+mashtree: mashSketch(TID1): Working on file 5 out of 8
+mashtree: mashSketch(TID2): Working on file 5 out of 8
+mashtree: mashSketch(TID4): Working on file 5 out of 7
+mashtree: mashSketch(TID3): Working on file 5 out of 7
+mashtree: mashSketch(TID1): Working on file 6 out of 8
+mashtree: mashSketch(TID2): Working on file 6 out of 8
+mashtree: mashSketch(TID3): Working on file 6 out of 7
+mashtree: mashSketch(TID4): Working on file 6 out of 7
+mashtree: mashSketch(TID1): Working on file 7 out of 8
+mashtree: mashSketch(TID2): Working on file 7 out of 8
+mashtree: mashSketch(TID3): Working on file 7 out of 7
+mashtree: mashSketch(TID4): Working on file 7 out of 7
+mashtree: mashSketch(TID1): Working on file 8 out of 8
+mashtree: mashSketch(TID2): Working on file 8 out of 8
+mashtree: mashDist(TID5): Distances for /tmp/MASHTREE.3FFGgz/GCF_025558585_1.fasta.msh
+mashtree: mashDist(TID6): Distances for /tmp/MASHTREE.3FFGgz/GCF_006742205_1.fasta.msh
+mashtree: mashDist(TID5): Distances for /tmp/MASHTREE.3FFGgz/GCF_900186985_1.fasta.msh
+mashtree: mashDist(TID7): Distances for /tmp/MASHTREE.3FFGgz/GCF_003012915_1.fasta.msh
+mashtree: mashDist(TID6): Distances for /tmp/MASHTREE.3FFGgz/GCF_003718735_1.fasta.msh
+mashtree: mashDist(TID5): Distances for /tmp/MASHTREE.3FFGgz/GCF_025558425_1.fasta.msh
+mashtree: mashDistance: Waiting to join thread (1/4, TID5)
+mashtree: mashDist(TID8): Distances for /tmp/MASHTREE.3FFGgz/GCF_015775975_1.fasta.msh
+mashtree: mashDist(TID7): Distances for /tmp/MASHTREE.3FFGgz/GCF_900636325_1.fasta.msh
+mashtree: mashDist(TID6): Distances for /tmp/MASHTREE.3FFGgz/GCF_003491325_1.fasta.msh
+mashtree: mashDist(TID5): Distances for /tmp/MASHTREE.3FFGgz/GCF_017357005_1.fasta.msh
+mashtree: mashDist(TID8): Distances for /tmp/MASHTREE.3FFGgz/GCF_039234925_1.fasta.msh
+mashtree: mashDist(TID7): Distances for /tmp/MASHTREE.3FFGgz/GCA_020544305_1.fasta.msh
+mashtree: mashDist(TID6): Distances for /tmp/MASHTREE.3FFGgz/GCF_029024965_1.fasta.msh
+mashtree: mashDist(TID8): Distances for /tmp/MASHTREE.3FFGgz/GCF_006094395_1.fasta.msh
+mashtree: mashDist(TID5): Distances for /tmp/MASHTREE.3FFGgz/GCF_038789205_1.fasta.msh
+mashtree: mashDist(TID7): Distances for /tmp/MASHTREE.3FFGgz/GCF_025561445_1.fasta.msh
+mashtree: mashDist(TID6): Distances for /tmp/MASHTREE.3FFGgz/GCF_000816085_1.fasta.msh
+mashtree: mashDist(TID8): Distances for /tmp/MASHTREE.3FFGgz/GCF_033597815_3.fasta.msh
+mashtree: mashDist(TID5): Distances for /tmp/MASHTREE.3FFGgz/GCF_003019255_1.fasta.msh
+mashtree: mashDist(TID7): Distances for /tmp/MASHTREE.3FFGgz/GCF_900458895_1.fasta.msh
+mashtree: mashDist(TID6): Distances for /tmp/MASHTREE.3FFGgz/GCF_001027105_1.fasta.msh
+mashtree: mashDist(TID8): Distances for /tmp/MASHTREE.3FFGgz/GCF_000010125_1.fasta.msh
+mashtree: mashDist(TID5): Distances for /tmp/MASHTREE.3FFGgz/GCF_040739495_1.fasta.msh
+mashtree: mashDist(TID7): Distances for /tmp/MASHTREE.3FFGgz/GCF_029024945_1.fasta.msh
+mashtree: mashDist(TID6): Distances for /tmp/MASHTREE.3FFGgz/GCF_050882105_1.fasta.msh
+mashtree: mashDist(TID5): Distances for /tmp/MASHTREE.3FFGgz/GCF_000236925_1.fasta.msh
+mashtree: mashDist(TID8): Distances for /tmp/MASHTREE.3FFGgz/GCF_029024625_1.fasta.msh
+mashtree: mashDist(TID6): Distances for /tmp/MASHTREE.3FFGgz/GCA_022493055_1.fasta.msh
+mashtree: mashDist(TID7): Distances for /tmp/MASHTREE.3FFGgz/GCF_022815905_2.fasta.msh
+mashtree: mashDist(TID8): Distances for /tmp/MASHTREE.3FFGgz/GCF_001618885_1.fasta.msh
+mashtree: mashDistance: Databasing distances (1/4, TID5)
+mashtree: mashDistance: Waiting to join thread (2/4, TID6)
+mashtree: mashDistance: Databasing distances (2/4, TID6)
+mashtree: mashDistance: Waiting to join thread (3/4, TID7)
+mashtree: mashDistance: Databasing distances (3/4, TID7)
+mashtree: mashDistance: Waiting to join thread (4/4, TID8)
+mashtree: mashDistance: Databasing distances (4/4, TID8)
+mashtree: mashDistance: Converting to phylip format into /tmp/MASHTREE.3FFGgz/distances.phylip
