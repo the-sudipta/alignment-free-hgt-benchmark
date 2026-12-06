@@ -1,0 +1,40 @@
+dataset	method	status	nrf	nqd
+real_neisseria	andi	failed		
+real_neisseria	cdmaws	done	0.555556	0.272432
+real_neisseria	cvtree	done	0.555556	0.231600
+real_neisseria	fswm	done	0.407407	0.155629
+real_neisseria	jolytree	done	0.296296	0.106842
+real_neisseria	mash	done	0.518519	0.173727
+real_neisseria	mashtree	done	0.444444	0.160482
+real_neisseria	multispam	done	0.481481	0.136617
+real_neisseria	peafowl	done	0.444444	0.226200
+real_neisseria	phylonium	failed		
+real_neisseria	sans	done	0.481481	0.164386
+real_neisseria	sans_tuned	done	0.407407	0.118956
+real_neisseria	skmer	done	0.407407	0.104725
+real_staphylococcus	andi	failed		
+real_staphylococcus	cdmaws	done	0.407407	0.250721
+real_staphylococcus	cvtree	done	0.407407	0.239336
+real_staphylococcus	fswm	done	0.259259	0.224229
+real_staphylococcus	jolytree	done	0.037037	0.003649
+real_staphylococcus	mash	done	0.185185	0.112644
+real_staphylococcus	mashtree	done	0.111111	0.040577
+real_staphylococcus	multispam	done	0.148148	0.050210
+real_staphylococcus	peafowl	done	0.259259	0.065608
+real_staphylococcus	phylonium	failed		
+real_staphylococcus	sans	done	0.185185	0.147747
+real_staphylococcus	sans_tuned	done	0.259259	0.079912
+real_staphylococcus	skmer	done	0.074074	0.010363
+real_streptococcus	andi	failed		
+real_streptococcus	cdmaws	done	0.407407	0.103850
+real_streptococcus	cvtree	done	0.444444	0.200584
+real_streptococcus	fswm	done	0.370370	0.106513
+real_streptococcus	jolytree	done	0.333333	0.084912
+real_streptococcus	mash	done	0.444444	0.179347
+real_streptococcus	mashtree	done	0.370370	0.086809
+real_streptococcus	multispam	done	0.444444	0.180332
+real_streptococcus	peafowl	done	0.481481	0.161540
+real_streptococcus	phylonium	failed		
+real_streptococcus	sans	done	0.370370	0.032585
+real_streptococcus	sans_tuned	done	0.444444	0.033753
+real_streptococcus	skmer	done	0.333333	0.084912

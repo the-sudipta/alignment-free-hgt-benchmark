@@ -97,7 +97,7 @@ def fig_overview(a, out):
                 ("taxa", 12, 14), ("", 14, 15), ("real genera", 15, 18)]
     rows = methods + ["sans_tuned"] + REFERENCES
     W, H = 900, 470
-    b = [text(8, 18, "A", 12, INK, weight="bold"), text(92, 18, f"Mean rank on {used} datasets (1 = best)", 10, INK, weight="bold")]
+    b = [text(8, 18, "A", 12, INK, weight="bold"), text(26, 18, f"Mean rank on {used} datasets (1 = best)", 10, INK, weight="bold")]
     ax0, ax1, top, rh = 92, 230, 62, 19.5
     X = lambda r: ax0 + (r - 1) / (len(methods) - 1) * (ax1 - ax0)
     for r in (1, 4, 8, 12):
@@ -109,7 +109,7 @@ def fig_overview(a, out):
     ly = top + rh * len(methods) + 22
     b += [dot(ax0, ly, C1), text(ax0 + 9, ly + 3, "nRF"), dot(ax0 + 50, ly, C2), text(ax0 + 59, ly + 3, "nQD")]
     bx, cw, ch, by = 372, 28.5, 19.5, 62
-    b += [text(262, 18, "B", 12, INK, weight="bold"), text(bx, 18, "Median nRF per condition", 10, INK, weight="bold")]
+    b += [text(bx - 76, 18, "B", 12, INK, weight="bold"), text(bx - 60, 18, "Median nRF per condition", 10, INK, weight="bold")]
     for name, s, e in families:
         if name:
             b += [text(bx + (s + e) / 2 * cw, by - 26, name, 8, INK2, "middle"), line(bx + s * cw + 2, by - 21, bx + e * cw - 2, by - 21, MUTED)]
@@ -194,19 +194,23 @@ def fig_highway(a, out):
         if med is not None:
             b.append(f"<rect x='{X(med) - 1.5:.1f}' y='{y - 7:.1f}' width='3' height='14' fill='{C1}'/>")
         p = num(r["p_holm"])
-        b.append(text(ax1 + 8, y + 3, f"p = {p:.3f}" if p is not None else "", 8, INK2))
+        b.append(text(ax1 + 8, y + 3, f"Holm p = {p:.3f}" if p is not None else "", 8, INK2))
     bx0, bx1 = 540, 740
     BX = lambda s: bx0 + s * (bx1 - bx0)
     b += [text(bx0 - 20, 18, "B", 12, INK, weight="bold"), text(bx0, 18, "Recipient next to donor", 10, INK, weight="bold")]
     for s in (0, 0.5, 1):
         b += [line(BX(s), top - 10, BX(s), top + rh * len(methods) - 8), text(BX(s), top + rh * len(methods) + 6, f"{s:.0%}", 8, MUTED, "middle")]
-    share = {(r["method"], r["h"]): num(r["share"]) for r in d2}
+    share = {(r["method"], r["h"]): r for r in d2}
     for i, m in enumerate(methods):
         y = top + i * rh
         for k, (h, c) in enumerate((("0.2", C3), ("0.4", C2))):
-            s = share.get((m, h))
-            if s is not None:
-                b.append(f"<rect x='{bx0:.1f}' y='{y - 7 + k * 7:.1f}' width='{BX(s) - bx0:.1f}' height='6' fill='{c}'/>")
+            r = share.get((m, h))
+            if r is None:
+                continue
+            # The bar shows the share; the count beside it keeps a zero share visible.
+            s = num(r["share"]) or 0
+            b += [f"<rect x='{bx0:.1f}' y='{y - 7 + k * 7:.1f}' width='{max(BX(s) - bx0, 1.5):.1f}' height='6' fill='{c}'/>",
+                  text(BX(s) + 5, y - 1.5 + k * 7, f"{r['donor_attraction']} of {r['datasets']}", 6.5, INK2)]
     ly = top + rh * len(methods) + 26
     b += [f"<rect x='{bx0}' y='{ly - 7}' width='10' height='7' fill='{C3}'/>", text(bx0 + 14, ly, "h = 0.2", 8),
           f"<rect x='{bx0 + 70}' y='{ly - 7}' width='10' height='7' fill='{C2}'/>", text(bx0 + 84, ly, "h = 0.4", 8)]
@@ -232,7 +236,7 @@ def fig_real(a, out):
         for k, (ds, _, c) in enumerate(genera):
             r = value.get((ds, m))
             if r and num(r["nrf"]) is not None:
-                b.append(dot(X(num(r["nrf"])), y + (k - 1) * 4, c, 3.5))
+                b.append(dot(X(num(r["nrf"])), y + (k - 1) * 6, c, 3))
             elif r:
                 b.append(text(ax1 + 4, y + 3 + (k - 1) * 8, "failed", 7, c))
     ly = top + rh * len(methods) + 26
