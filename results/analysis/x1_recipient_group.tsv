@@ -1,0 +1,17 @@
+run	donor_in_group	datasets
+andi	4	9
+cdmaws	3	9
+cvtree	4	9
+fswm	3	9
+jolytree	4	9
+mash	3	9
+mashtree	3	9
+multispam	2	9
+peafowl	4	9
+phylonium	4	9
+sans	2	9
+skmer	3	9
+iqtree_true	3	9
+caster_site	4	9
+treeqmc	0	9
+wtreeqmc	0	9
