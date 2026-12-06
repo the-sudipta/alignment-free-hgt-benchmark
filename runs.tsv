@@ -395,3 +395,6 @@ real_streptococcus	sans	done	15	1109	AMD EPYC 9V74 80-Core Processor	4	15.6	ubun
 real_streptococcus	sans_tuned	done	14	834	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
 real_streptococcus	skmer	done	5	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
 real_streptococcus	peafowl	done	8053	7196	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+real_neisseria	fswm	done	82	1266	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+real_staphylococcus	fswm	done	122	1363	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+real_streptococcus	fswm	done	56	1097	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
