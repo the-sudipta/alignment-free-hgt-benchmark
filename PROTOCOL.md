@@ -133,4 +133,49 @@ references give the error reached with the true alignment or gene trees.
 
 ## Amendments
 
-None yet.
+### Amendment 1 (6 December 2026; before any run and before any real genome was downloaded)
+
+**What had been done or seen when this was written.** The 20 new simulated datasets of Section 2
+were made (machine check passed: `hgt_h000_r1` was made again with SHA-256
+`139fb31e...441b`, equal to the earlier manifest); their hashes are committed with this
+amendment. No method has run on them. No real genome below has been chosen or downloaded.
+
+1. **One repository.** Everything this study uses is kept in this repository, so that nothing has
+   to be looked up elsewhere. The finished runs reused from our earlier benchmark (Section 1),
+   their SHA-256 seals, the earlier pre-registration text, the earlier data manifests and the
+   earlier simulated genomes are copied into the folder `earlier/` (and the genomes into the
+   branch `data`). They are copies, not new results: they were made and sealed in our earlier,
+   pre-registered study, before this protocol was written.
+2. **Code in small modules.** The code is split by feature, with the same behaviour:
+   `sim/` (random numbers, Newick trees, transfers, gene trees), `metrics/` (tree distances),
+   `bench/` (datasets, methods, runs, seals). The tree-distance code replaces the earlier
+   program's comparison command; it reproduces the stored comparison of all 741 reused evaluation
+   runs exactly. The gene-tree code still reproduces the earlier generator byte for byte, and it
+   gives the same files for all 20 new datasets. File names change accordingly:
+   `scripts/treecmp.py` is now `metrics/compare_trees.py`, its check
+   `results/treecmp_check_earlier_runs.tsv` is now `results/check_earlier_comparisons.tsv`, and
+   the versions of Section 3 are those of `bench/tools/install_tools.sh` (written per runner to
+   `versions/` of the branch `state`).
+3. **Cloud jobs.** Instead of waves of packed jobs, there is one job per dataset and group of
+   methods (Peafowl; Multi-SpaM; all other tools with the references), at most 20 at a time. The
+   commands, settings and the time limit of 5 h 30 min per run do not change.
+4. **Real datasets** (new; registered here before any genome is chosen or downloaded).
+   - Source: GTDB release 232 (`bac120_r232.tree` and `bac120_taxonomy_r232.tsv`; their SHA-256
+     values are recorded when they are downloaded).
+   - Three genera known for frequent gene transfer and recombination: `g__Streptococcus`,
+     `g__Staphylococcus` and `g__Neisseria`. Dataset names: `real_streptococcus`,
+     `real_staphylococcus`, `real_neisseria`.
+   - Candidates: the leaves of `bac120_r232.tree` (GTDB species representatives) whose GTDB genus
+     is exactly that genus, and whose NCBI assembly level is "Complete Genome" (NCBI Datasets,
+     queried once; the answer is recorded).
+   - Choice: candidates sorted by accession; up to 30 are drawn without replacement by a
+     Fisher-Yates draw with `SplitMix64(2026)` (the generator of Section 2). If there are 30 or
+     fewer, all are used. A genome that cannot be downloaded is replaced by the next one drawn.
+   - Genome: every sequence of the assembly (chromosomes and plasmids), the GENOME_FASTA of NCBI
+     Datasets, one file per genome; SHA-256 recorded.
+   - Reference tree: `bac120_r232.tree` restricted to the chosen leaves (topology only). It is an
+     estimate from 120 marker proteins, not a known truth; this is stated wherever it is used.
+   - Methods: the twelve alignment-free methods (and SANS with k = 15). There are no
+     alignment-based references, since no true alignment exists.
+   - **D4 (descriptive).** Per method and real dataset: nRF and nQD to the GTDB tree, and
+     failures. No hypothesis is tested on the real data.

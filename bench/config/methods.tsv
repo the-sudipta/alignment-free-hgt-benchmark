@@ -1,0 +1,15 @@
+method	kind	default	tuned	estimate_seconds	source
+andi	tool	-	-	60	earlier Amendment 8b
+cdmaws	tool	-	-	120	earlier Amendment 8b
+cvtree	tool	7	-	60	earlier Amendment 8b; tuning kept the default
+fswm	tool	12	-	120	earlier Amendment 8b; tuning kept the default
+jolytree	tool	-	-	120	earlier Amendment 8b
+mash	tool	21	-	60	earlier Amendment 8b; tuning kept the default
+mashtree	tool	21	-	60	earlier Amendment 8b; tuning kept the default
+multispam	tool	10	-	1500	earlier Amendment 8b; tuning kept the default
+peafowl	tool	-	-	3000	earlier Amendment 8b
+phylonium	tool	-	-	60	earlier Amendment 8b
+sans	tool	31	15	60	earlier Amendment 8b; tuned k = 15 on the six tuning datasets
+skmer	tool	31	-	60	earlier Amendment 8b; tuning kept the default
+iqtree_true	iqtree	-	-	600	earlier Amendment 8a
+refs	refs	-	-	1800	earlier Amendment 9

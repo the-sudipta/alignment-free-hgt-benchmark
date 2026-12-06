@@ -1,0 +1,135 @@
+name: Benchmark runs
+
+# The runs of PROTOCOL.md: every alignment-free tool and every alignment-based reference on every
+# dataset. One job per (dataset, group of methods), at most 20 at a time. Every finished run is
+# committed to the branch `state`; starting the workflow again runs only what is missing.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: benchmark
+  cancel-in-progress: false
+
+env:
+  STATE_BRANCH: state
+
+jobs:
+  # 1. Make the state branch if needed, and list the jobs that still have work.
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      count: ${{ steps.plan.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the state branch if it does not exist
+        run: |
+          if ! git ls-remote --exit-code --heads origin "$STATE_BRANCH" > /dev/null; then
+            git worktree add -q --detach "$RUNNER_TEMP/new"
+            cd "$RUNNER_TEMP/new"
+            git checkout -q --orphan state-start
+            git rm -rq --cached .
+            find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+            mkdir results && touch results/.keep
+            printf '# state\n\nFinished runs of the benchmark (PROTOCOL.md), committed by the workflow. Every run folder is sealed with SHA-256 (files.sha256); check with: python3 bench/seal.py check results\n' > README.md
+            git add -A
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "🎉 : Start the state of the benchmark runs"
+            git push -q origin "HEAD:refs/heads/$STATE_BRANCH"
+          fi
+      - name: List the jobs with work left
+        id: plan
+        run: |
+          git fetch -q --no-tags --depth 1 origin "+refs/heads/$STATE_BRANCH:refs/remotes/origin/state"
+          git worktree add -q --detach "$RUNNER_TEMP/state" origin/state
+          python3 bench/plan_jobs.py "$RUNNER_TEMP/state"
+
+  # 2. One job per (dataset, group): install the tools, fetch the input, run, keep the output.
+  run:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    name: ${{ matrix.dataset }} ${{ matrix.group }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL
+      - name: Ubuntu packages
+        timeout-minutes: 60
+        run: |
+          printf 'Acquire::Retries "5";\nAcquire::http::Timeout "60";\n' | sudo tee /etc/apt/apt.conf.d/80-retries > /dev/null
+          for try in 1 2 3; do
+            if sudo timeout 1200 bash bench/tools/install_tools.sh system; then exit 0; fi
+            echo "::warning::Ubuntu packages failed (try $try of 3)"; sleep 60
+          done
+          exit 1
+      - name: Processor of this runner (the tools are compiled for it, so the cache is per processor)
+        run: echo "CPU_KEY=$({ grep -m 1 'model name' /proc/cpuinfo; grep -m 1 '^flags' /proc/cpuinfo; } | sha256sum | cut -c1-16)" >> "$GITHUB_ENV"
+      - name: Restore the tools
+        id: tools
+        uses: actions/cache/restore@v4
+        with:
+          path: /opt/bench
+          key: tools-${{ hashFiles('bench/tools/install_tools.sh') }}-${{ env.CPU_KEY }}
+      - name: Build the tools
+        if: steps.tools.outputs.cache-hit != 'true'
+        run: |
+          sudo mkdir -p /opt/bench && sudo chown "$USER" /opt/bench
+          bash bench/logged.sh "Build the tools" bash bench/tools/install_tools.sh build
+      - name: Keep the tools
+        if: steps.tools.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: /opt/bench
+          key: tools-${{ hashFiles('bench/tools/install_tools.sh') }}-${{ env.CPU_KEY }}
+      - name: Input (checked against the manifest)
+        run: sh bench/get_input.sh "${{ matrix.dataset }}"
+      - name: Run
+        run: |
+          export PATH="/opt/bench/bin:$PATH"
+          python3 bench/run_job.py --dataset "${{ matrix.dataset }}" --group "${{ matrix.group }}" \
+            --out "$RUNNER_TEMP/out" --scratch "$RUNNER_TEMP/scratch"
+          mkdir -p "$RUNNER_TEMP/out/versions"
+          bash bench/tools/install_tools.sh versions "$RUNNER_TEMP/out/versions/$CPU_KEY.tsv"
+      - name: Keep the output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.dataset }}-${{ matrix.group }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: ignore
+          retention-days: 30
+
+  # 3. Put every finished run into the state branch and seal it.
+  collect:
+    needs: [plan, run]
+    if: always() && needs.plan.outputs.count != '0'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          path: ${{ runner.temp }}/outputs
+      - name: Collect, seal and commit
+        run: |
+          git fetch -q --no-tags origin "+refs/heads/$STATE_BRANCH:refs/remotes/origin/state"
+          git worktree add -q -B state-update "$RUNNER_TEMP/state" origin/state
+          python3 bench/collect.py "$RUNNER_TEMP/outputs" "$RUNNER_TEMP/state"
+          mkdir -p "$RUNNER_TEMP/state/versions"
+          find "$RUNNER_TEMP/outputs" -path '*/versions/*.tsv' -exec cp {} "$RUNNER_TEMP/state/versions/" \;
+          cd "$RUNNER_TEMP/state"
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "📊 data : Add finished runs (workflow run ${{ github.run_id }})" || echo "nothing new"
+          git push -q origin "HEAD:refs/heads/$STATE_BRANCH"
