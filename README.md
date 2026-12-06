@@ -25,4 +25,7 @@ sealed runs, committed by the workflow `.github/workflows/benchmark.yml`.
 Only the Python 3 standard library is needed for the code in this repository. The data are made
 with IQ-TREE 2.4.0 (AliSim).
 
+Archive: the branches `main` (f7bfcaa), `data` (331a615) and `state` (70ebb21), as used for the
+paper, are archived at Zenodo: [doi:10.5281/zenodo.24893322](https://doi.org/10.5281/zenodo.24893322).
+
 Licence: MIT (see [LICENSE](LICENSE)).
