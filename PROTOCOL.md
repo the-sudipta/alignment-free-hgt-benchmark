@@ -179,3 +179,32 @@ amendment. No method has run on them. No real genome below has been chosen or do
      alignment-based references, since no true alignment exists.
    - **D4 (descriptive).** Per method and real dataset: nRF and nQD to the GTDB tree, and
      failures. No hypothesis is tested on the real data.
+
+### Amendment 2 (6 December 2026; after the runs and before any analysis)
+
+**What had been seen when this was written.** Both workflow runs had finished (runs 47602884392 and
+47603814362). Of their 399 runs, 390 gave a tree and 9 failed. We read the outcome of every run, the
+logs of the 9 failed runs, and the leaf names of three FSWM trees on simulated data (to check
+point 1). No result on the real datasets was read, no results were summarised, and no analysis
+was run.
+
+1. **FSWM on the real datasets failed because of our wrapper.** FSWM writes its distance matrix in
+   strict PHYLIP format, which keeps only the first 10 characters of a name. The real genomes are
+   named by their NCBI accessions, such as `GCF_900187305_1`, and many of these share their first
+   10 characters. Our neighbour-joining step then stopped at duplicate names (see `run.log` of
+   these runs). FSWM itself had finished. The fault is in our code, not in the method. The
+   simulated datasets are not affected, since their names have at most 3 characters.
+   - Fix in `bench/tools/bench_tools.sh`: FSWM gets the short names s1, s2, ... in place of the
+     real names, and the real names are put back into its distance matrix before neighbour
+     joining. The FSWM command, its pattern weight and all other methods stay unchanged.
+   - The three failed FSWM run folders and their rows of `runs.tsv` are removed from the branch
+     `state`. They stay in its history (commit `182bc4f`). FSWM then runs again on the three real
+     datasets, with the committed workflow.
+2. **andi and phylonium on the real datasets failed; this is a result.** Both tools stopped because
+   some pairs of genomes share too little sequence for their method (their messages are in
+   `stderr.txt`). The earlier benchmark recorded the same failure of both tools on its most
+   divergent simulated data. Under Section 4 every failure is a result, so these six runs are kept
+   and reported. Nothing changes.
+3. **Running the workflow again.** A job always runs every method of its group, but a run already
+   in the branch `state` is never replaced (`bench/collect.py`). From now on, `bench/collect.py`
+   adds to `runs.tsv` only the rows of the runs it copies, so every run keeps exactly one row.

@@ -91,9 +91,15 @@ phylonium) # phylonium 1.7, defaults; NJ
     record "$(phylonium --version 2>&1 | head -1)" "phylonium -t $T <files>; NJ (Biopython 1.84)"
     run phylonium -t $T "$w"/genomes/*.fasta > "$w/d.phy" 2> "$out/stderr.txt" && nj phylip "$w/d.phy" ;;
 fswm) # FSWM, default pattern weight 12; one record per genome; NJ
+    # FSWM keeps only the first 10 characters of a name, so long names can clash
+    # (PROTOCOL.md, Amendment 2). It gets the short names s1, s2, ... instead, and the
+    # real names are put back into its distance matrix before NJ.
     k=${setting:-12}
-    record "FSWM commit $(cd $B/FSWM && git rev-parse --short HEAD)" "fswm -k $k -t $T joined.fasta; NJ (Biopython 1.84)"
-    (cd "$w" && run "$B/FSWM/fswm" -k "$k" -t $T joined.fasta) > "$out/stdout.txt" 2> "$out/stderr.txt" && nj phylip "$w/DMat" ;;
+    record "FSWM commit $(cd $B/FSWM && git rev-parse --short HEAD)" "fswm -k $k -t $T short.fasta (taxa named s1..sN, real names put back); NJ (Biopython 1.84)"
+    awk -v names="$w/names.tsv" '/^>/{n++; print "s" n "\t" substr($1,2) > names; print ">s" n; next} {print}' "$w/joined.fasta" > "$w/short.fasta"
+    (cd "$w" && run "$B/FSWM/fswm" -k "$k" -t $T short.fasta) > "$out/stdout.txt" 2> "$out/stderr.txt" &&
+    awk 'NR==FNR{real[$1]=$2; next} FNR==1{print; next} {name=$1; $1=""; print real[name] $0}' "$w/names.tsv" "$w/DMat" > "$w/DMat_named" &&
+    nj phylip "$w/DMat_named" ;;
 multispam) # Multi-SpaM, defaults (weight 10, 100 don't-care positions, 1,000,000 quartet blocks)
     k=${setting:-10}
     record "Multi-SpaM commit $(cd $B/multi-SpaM && git rev-parse --short HEAD)" "multispam.py -t $T -k $k -i joined.fasta -o tree"
