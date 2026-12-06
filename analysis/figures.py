@@ -28,9 +28,10 @@ def esc(t):
 
 
 # A text element.
-def text(x, y, t, size=9, color=INK2, anchor="start", weight="normal"):
+def text(x, y, t, size=9, color=INK2, anchor="start", weight="normal", style="normal", rotate=0):
+    turn = f" transform='rotate({rotate} {x:.1f} {y:.1f})'" if rotate else ""
     return (f"<text x='{x:.1f}' y='{y:.1f}' font-size='{size}' fill='{color}' text-anchor='{anchor}' "
-            f"font-weight='{weight}' {FONT}>{esc(t)}</text>")
+            f"font-weight='{weight}' font-style='{style}'{turn} {FONT}>{esc(t)}</text>")
 
 
 # A line element.
@@ -86,7 +87,6 @@ def num(v):
 # Figure 2: (A) mean ranks of the twelve methods, (B) median nRF of every method in every condition.
 def fig_overview(a, out):
     ranks = {(r["measure"], r["method"]): num(r["mean_rank"]) for r in read(a, "ranks_all.tsv")}
-    used = read(a, "ranks_all.tsv")[0]["datasets"]
     methods = sorted({m for _, m in ranks}, key=lambda m: ranks[("nrf", m)])
     med = {(r["run"], r["condition"]): r for r in read(a, "medians.tsv")}
     cols = [("afproject", "AF"), ("h000", "0"), ("h010", ".1"), ("h020", ".2"), ("h040", ".4"), ("h060", ".6"),
@@ -97,7 +97,7 @@ def fig_overview(a, out):
                 ("taxa", 12, 14), ("", 14, 15), ("real genera", 15, 18)]
     rows = methods + ["sans_tuned"] + REFERENCES
     W, H = 900, 470
-    b = [text(8, 18, "A", 12, INK, weight="bold"), text(26, 18, f"Mean rank on {used} datasets (1 = best)", 10, INK, weight="bold")]
+    b = [text(8, 18, "A", 12, INK, weight="bold"), text(26, 18, "Mean rank", 10, INK, weight="bold")]
     ax0, ax1, top, rh = 92, 230, 62, 19.5
     X = lambda r: ax0 + (r - 1) / (len(methods) - 1) * (ax1 - ax0)
     for r in (1, 4, 8, 12):
@@ -109,7 +109,7 @@ def fig_overview(a, out):
     ly = top + rh * len(methods) + 22
     b += [dot(ax0, ly, C1), text(ax0 + 9, ly + 3, "nRF"), dot(ax0 + 50, ly, C2), text(ax0 + 59, ly + 3, "nQD")]
     bx, cw, ch, by = 372, 28.5, 19.5, 62
-    b += [text(bx - 76, 18, "B", 12, INK, weight="bold"), text(bx - 60, 18, "Median nRF per condition", 10, INK, weight="bold")]
+    b += [text(bx - 76, 18, "B", 12, INK, weight="bold"), text(bx - 60, 18, "Median nRF", 10, INK, weight="bold")]
     for name, s, e in families:
         if name:
             b += [text(bx + (s + e) / 2 * cw, by - 26, name, 8, INK2, "middle"), line(bx + s * cw + 2, by - 21, bx + e * cw - 2, by - 21, MUTED)]
@@ -143,9 +143,10 @@ def fig_random(a, out):
     rows = {r["method"]: r for r in read(a, "d3_random_series.tsv")}
     levels = [("h000", 0), ("h010", 0.1), ("h020", 0.2), ("h040", 0.4), ("h060", 0.6), ("h080", 0.8)]
     methods = sorted(rows, key=lambda m: NAME[m].lower())
-    cols, pw, ph, gx, gy, x0, y0 = 6, 112, 92, 18, 48, 40, 40
-    W, H = x0 + cols * (pw + gx), y0 + 2 * (ph + gy) + 10
-    b = [text(8, 18, "Median nRF (95% CI) against the share of transferred genes (random transfer, 30 taxa)", 10, INK, weight="bold")]
+    cols, pw, ph, gx, gy, x0, y0 = 6, 112, 92, 18, 48, 52, 22
+    W, H = x0 + cols * (pw + gx), y0 + 2 * (ph + gy) + 14
+    b = [text(14, y0 + ph + gy / 2, "median nRF", 9, INK2, "middle", rotate=-90),
+         text(x0 + (cols * (pw + gx) - gx) / 2, H - 8, "share h of randomly transferred genes", 9, INK2, "middle")]
     for k, m in enumerate(methods):
         px, py = x0 + (k % cols) * (pw + gx), y0 + (k // cols) * (ph + gy)
         X = lambda h: px + h / 0.8 * pw
@@ -175,13 +176,14 @@ def fig_highway(a, out):
     d1 = read(a, "d1_nrf.tsv")
     d2 = read(a, "d2_donor_attraction.tsv")
     methods = [r["method"] for r in sorted(d1, key=lambda r: num(r["median_difference"]) or 0, reverse=True)]
-    W, H = 760, 60 + 22 * len(methods) + 40
-    ax0, ax1, top, rh = 120, 400, 52, 22
+    W, H = 760, 40 + 15 * len(methods) + 46
+    ax0, ax1, top, rh = 120, 400, 38, 15
     X = lambda v: ax0 + (v + 0.4) / 0.8 * (ax1 - ax0)
-    b = [text(8, 18, "A", 12, INK, weight="bold"), text(ax0, 18, "nRF under highway minus random transfer (10 pairs)", 10, INK, weight="bold")]
+    b = [text(8, 18, "A", 12, INK, weight="bold"), text(26, 18, "Highway minus random", 10, INK, weight="bold")]
     for v in (-0.4, -0.2, 0, 0.2, 0.4):
         b += [line(X(v), top - 10, X(v), top + rh * len(methods) - 8, INK2 if v == 0 else GRID),
               text(X(v), top + rh * len(methods) + 6, v, 8, MUTED, "middle")]
+    b.append(text((ax0 + ax1) / 2, top + rh * len(methods) + 20, "difference in nRF", 9, INK2, "middle"))
     by_method = {r["method"]: r for r in d1}
     for i, m in enumerate(methods):
         y = top + i * rh
@@ -197,7 +199,7 @@ def fig_highway(a, out):
         b.append(text(ax1 + 8, y + 3, f"Holm p = {p:.3f}" if p is not None else "", 8, INK2))
     bx0, bx1 = 540, 740
     BX = lambda s: bx0 + s * (bx1 - bx0)
-    b += [text(bx0 - 20, 18, "B", 12, INK, weight="bold"), text(bx0, 18, "Recipient next to donor", 10, INK, weight="bold")]
+    b += [text(bx0 - 20, 18, "B", 12, INK, weight="bold"), text(bx0, 18, "Recipient sister to donor", 10, INK, weight="bold")]
     for s in (0, 0.5, 1):
         b += [line(BX(s), top - 10, BX(s), top + rh * len(methods) - 8), text(BX(s), top + rh * len(methods) + 6, f"{s:.0%}", 8, MUTED, "middle")]
     share = {(r["method"], r["h"]): r for r in d2}
@@ -209,9 +211,10 @@ def fig_highway(a, out):
                 continue
             # The bar shows the share; the count beside it keeps a zero share visible.
             s = num(r["share"]) or 0
-            b += [f"<rect x='{bx0:.1f}' y='{y - 7 + k * 7:.1f}' width='{max(BX(s) - bx0, 1.5):.1f}' height='6' fill='{c}'/>",
-                  text(BX(s) + 5, y - 1.5 + k * 7, f"{r['donor_attraction']} of {r['datasets']}", 6.5, INK2)]
-    ly = top + rh * len(methods) + 26
+            b += [f"<rect x='{bx0:.1f}' y='{y - 6 + k * 6:.1f}' width='{max(BX(s) - bx0, 1.5):.1f}' height='5' fill='{c}'/>",
+                  text(BX(s) + 5, y - 1.5 + k * 6, f"{r['donor_attraction']} of {r['datasets']}", 6, INK2)]
+    b.append(text((bx0 + bx1) / 2, top + rh * len(methods) + 20, "share of highway datasets", 9, INK2, "middle"))
+    ly = top + rh * len(methods) + 36
     b += [f"<rect x='{bx0}' y='{ly - 7}' width='10' height='7' fill='{C3}'/>", text(bx0 + 14, ly, "h = 0.2", 8),
           f"<rect x='{bx0 + 70}' y='{ly - 7}' width='10' height='7' fill='{C2}'/>", text(bx0 + 84, ly, "h = 0.4", 8)]
     save(out, "fig4_highway", W, H, b)
@@ -223,10 +226,10 @@ def fig_real(a, out):
     genera = [("real_streptococcus", "Streptococcus", C1), ("real_staphylococcus", "Staphylococcus", C2),
               ("real_neisseria", "Neisseria", C3)]
     methods = sorted({r["method"] for r in rows}, key=lambda m: NAME[m].lower())
-    W, H = 560, 60 + 22 * len(methods) + 40
-    ax0, ax1, top, rh = 120, 520, 52, 22
+    W, H = 760, 18 + 14 * len(methods) + 46
+    ax0, ax1, top, rh = 120, 660, 14, 14
     X = lambda v: ax0 + v * (ax1 - ax0)
-    b = [text(ax0, 18, "nRF against the GTDB reference tree (30 genomes per genus)", 10, INK, weight="bold")]
+    b = [text((ax0 + ax1) / 2, top + rh * len(methods) + 20, "nRF against the GTDB tree", 9, INK2, "middle")]
     for v in (0, 0.25, 0.5, 0.75, 1):
         b += [line(X(v), top - 10, X(v), top + rh * len(methods) - 8), text(X(v), top + rh * len(methods) + 6, v, 8, MUTED, "middle")]
     value = {(r["dataset"], r["method"]): r for r in rows}
@@ -236,12 +239,12 @@ def fig_real(a, out):
         for k, (ds, _, c) in enumerate(genera):
             r = value.get((ds, m))
             if r and num(r["nrf"]) is not None:
-                b.append(dot(X(num(r["nrf"])), y + (k - 1) * 6, c, 3))
+                b.append(dot(X(num(r["nrf"])), y + (k - 1) * 3.5, c, 2.8))
             elif r:
-                b.append(text(ax1 + 4, y + 3 + (k - 1) * 8, "failed", 7, c))
-    ly = top + rh * len(methods) + 26
+                b.append(text(ax1 + 8 + k * 30, y + 3, "failed", 7, c))
+    ly = top + rh * len(methods) + 36
     for k, (_, name, c) in enumerate(genera):
-        b += [dot(ax0 + k * 120, ly - 3, c), text(ax0 + 8 + k * 120, ly, name, 8.5, INK2)]
+        b += [dot(ax0 + k * 110, ly - 3, c), text(ax0 + 8 + k * 110, ly, name, 8.5, INK2, style="italic")]
     save(out, "fig5_real", W, H, b)
 
 
