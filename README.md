@@ -9,6 +9,11 @@ genera known for frequent transfer.
 and it was committed before any new dataset existed. Its amendments are dated and committed
 before the runs they concern.
 
+**Follow-up study: [PROTOCOL_FOLLOWUP.md](PROTOCOL_FOLLOWUP.md).** It tests directional against
+random transfer again, on 20 new pairs of datasets, and adds harder settings. It is registered at
+the Open Science Framework ([osf.io/f4ku9](https://osf.io/f4ku9), 26 December 2026). `sim/make_followup_data.sh`
+makes its datasets and `analysis/followup.py` holds its analysis. The first study stays as it is.
+
 | Folder | Feature |
 |---|---|
 | `sim/` | Simulated data: random numbers, Newick trees, transfers, gene trees; `make_data.sh` makes the datasets |
