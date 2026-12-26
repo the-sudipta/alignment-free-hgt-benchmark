@@ -134,3 +134,16 @@ every job, so no method has run on the new datasets and no result exists. The ru
    need the closed server can then run first.
 
 The datasets, methods, versions, commits, commands, settings, limits and analyses do not change.
+
+### Amendment 2 (26 December 2026; before any result was looked at)
+
+**What had been done or seen when this was written.** All 140 runs of Peafowl and Multi-SpaM on the
+new datasets are finished and sealed (workflow run 51938694984). None failed. Only the number of
+finished runs was checked. No tree and no error value was looked at. The server of JolyTree and REQ
+is still closed.
+
+1. **JolyTree gets its own group of cloud jobs.** It is the only method that needs the closed
+   server. The other tools and the references can then run without waiting. JolyTree runs on all 70
+   datasets when its pinned version can be downloaded again.
+
+The datasets, methods, versions, commits, commands, settings, limits and analyses do not change.

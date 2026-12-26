@@ -1,15 +1,17 @@
 """Feature: the methods of the benchmark runs and how they are grouped into cloud jobs.
 
-The method table is bench/config/methods.tsv. Each dataset is run by three jobs, so that no job
+The method table is bench/config/methods.tsv. Each dataset is run by four jobs, so that no job
 comes near GitHub's limit of 6 hours: one for Peafowl, one for Multi-SpaM (the two slowest
-tools) and one for all the other tools and the alignment-based references.
+tools), one for JolyTree (its server can be closed, PROTOCOL_FOLLOWUP.md, Amendment 2) and one for
+all the other tools and the alignment-based references.
 """
 import csv
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TABLE = os.path.join(HERE, "config", "methods.tsv")
-GROUPS = ("peafowl", "multispam", "others")
+OWN_JOB = ("peafowl", "multispam", "jolytree")   # methods with a job of their own
+GROUPS = OWN_JOB + ("others",)
 
 
 # Read the method table: a list of dicts (method, kind, default, tuned, ...).
@@ -26,9 +28,9 @@ def runs_of(row):
     return runs
 
 
-# The group of a method row ('peafowl', 'multispam' or 'others').
+# The group of a method row: its own name, or 'others'.
 def group_of(row):
-    return row["method"] if row["method"] in ("peafowl", "multispam") else "others"
+    return row["method"] if row["method"] in OWN_JOB else "others"
 
 
 # The runs of one job: [(run name, kind, method, setting)] for one group and one dataset.

@@ -190,7 +190,8 @@ steps_of() {
     case $1 in
         peafowl) echo "python_env peafowl" ;;
         multispam) echo "python_env multispam" ;;
-        others) echo "$STEPS" ;;
+        jolytree) echo "python_env mash jolytree" ;;
+        others) echo "${STEPS/jolytree/}" ;;
         *) echo "unknown group: $1" >&2; return 1 ;;
     esac
 }
@@ -240,7 +241,7 @@ versions() {
 
 case ${1:-} in
     system) install_system ;;
-    build) build_all "${2:?group: peafowl, multispam or others}" ;;
+    build) build_all "${2:?group: peafowl, multispam, jolytree or others}" ;;
     step) "install_${2:?program}" ;;                   # one program (used by build_all)
     versions) versions "${2:?output file}" ;;
     *) echo "usage: $0 system | build <group> | step <program> | versions <out>" >&2; exit 2 ;;

@@ -10,10 +10,11 @@ on:
       groups:
         description: Groups of methods to run
         type: choice
-        default: peafowl multispam others
+        default: peafowl multispam jolytree others
         options:
-          - peafowl multispam others
+          - peafowl multispam jolytree others
           - peafowl multispam
+          - jolytree
           - others
 
 permissions:
