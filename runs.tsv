@@ -1588,3 +1588,73 @@ e2_hw3x040_r9	fasttree_genes	done	176	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24
 e2_hw3x040_r9	caster_site	done	69	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
 e2_hw3x040_r9	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
 e2_hw3x040_r9	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r1	jolytree	done	28	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	jolytree	done	27	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	jolytree	done	28	30	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	jolytree	done	27	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r9	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r1	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r2	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r5	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r8	jolytree	done	28	30	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r9	jolytree	done	27	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r10	jolytree	done	29	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r3	jolytree	done	27	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	jolytree	done	28	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r5	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r6	jolytree	done	29	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	jolytree	done	27	30	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	jolytree	done	28	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	jolytree	done	28	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r4	jolytree	done	29	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r5	jolytree	done	28	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r7	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r8	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r9	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	jolytree	done	29	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	jolytree	done	28	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	jolytree	done	29	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	jolytree	done	28	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	jolytree	done	28	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	jolytree	done	28	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	jolytree	done	28	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	jolytree	done	28	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r3	jolytree	done	27	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r4	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r5	jolytree	done	27	30	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	jolytree	done	27	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r7	jolytree	done	27	30	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	jolytree	done	27	30	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r9	jolytree	done	27	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1

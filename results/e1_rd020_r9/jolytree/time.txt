@@ -1,0 +1,23 @@
+	Command being timed: "timeout -k 60 330m bash /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/bench/tools/bench_tools.sh jolytree /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/simulated/e1_rd020_r9/sequences.fasta /home/runner/work/_temp/out/results/e1_rd020_r9/jolytree"
+	User time (seconds): 11.05
+	System time (seconds): 4.44
+	Percent of CPU this job got: 57%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 31376
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 57
+	Minor (reclaiming a frame) page faults: 2213835
+	Voluntary context switches: 32515
+	Involuntary context switches: 9106
+	Swaps: 0
+	File system inputs: 992
+	File system outputs: 300272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
