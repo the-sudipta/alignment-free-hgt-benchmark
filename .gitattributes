@@ -5,3 +5,4 @@
 data/manifests/** -text
 *.tar.gz binary
 earlier/data/** -text
+*.bundle binary

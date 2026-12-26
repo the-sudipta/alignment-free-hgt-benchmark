@@ -6,6 +6,15 @@ name: Benchmark runs
 
 on:
   workflow_dispatch:
+    inputs:
+      groups:
+        description: Groups of methods to run
+        type: choice
+        default: peafowl multispam others
+        options:
+          - peafowl multispam others
+          - peafowl multispam
+          - others
 
 permissions:
   contents: write
@@ -43,10 +52,13 @@ jobs:
           fi
       - name: List the jobs with work left
         id: plan
+        env:
+          GROUPS_TO_RUN: ${{ inputs.groups }}
         run: |
           git fetch -q --no-tags --depth 1 origin "+refs/heads/$STATE_BRANCH:refs/remotes/origin/state"
           git worktree add -q --detach "$RUNNER_TEMP/state" origin/state
-          python3 bench/plan_jobs.py "$RUNNER_TEMP/state"
+          # shellcheck disable=SC2086   # the groups are several words
+          python3 bench/plan_jobs.py "$RUNNER_TEMP/state" $GROUPS_TO_RUN
 
   # 2. One job per (dataset, group): install the tools, fetch the input, run, keep the output.
   run:
@@ -79,19 +91,19 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: /opt/bench
-          key: tools-${{ hashFiles('bench/tools/install_tools.sh') }}-${{ env.CPU_KEY }}
+          key: tools-${{ matrix.group }}-${{ hashFiles('bench/tools/install_tools.sh') }}-${{ env.CPU_KEY }}
       - name: Build the tools
         if: steps.tools.outputs.cache-hit != 'true'
         run: |
           sudo mkdir -p /opt/bench && sudo chown "$USER" /opt/bench
-          bash bench/logged.sh "Build the tools" bash bench/tools/install_tools.sh build
+          bash bench/logged.sh "Build the tools" bash bench/tools/install_tools.sh build "${{ matrix.group }}"
       - name: Keep the tools
         if: steps.tools.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         continue-on-error: true
         with:
           path: /opt/bench
-          key: tools-${{ hashFiles('bench/tools/install_tools.sh') }}-${{ env.CPU_KEY }}
+          key: tools-${{ matrix.group }}-${{ hashFiles('bench/tools/install_tools.sh') }}-${{ env.CPU_KEY }}
       - name: Input (checked against the manifest)
         run: sh bench/get_input.sh "${{ matrix.dataset }}"
       - name: Run
@@ -100,7 +112,7 @@ jobs:
           python3 bench/run_job.py --dataset "${{ matrix.dataset }}" --group "${{ matrix.group }}" \
             --out "$RUNNER_TEMP/out" --scratch "$RUNNER_TEMP/scratch"
           mkdir -p "$RUNNER_TEMP/out/versions"
-          bash bench/tools/install_tools.sh versions "$RUNNER_TEMP/out/versions/$CPU_KEY.tsv"
+          bash bench/tools/install_tools.sh versions "$RUNNER_TEMP/out/versions/$CPU_KEY-${{ matrix.group }}.tsv"
       - name: Keep the output
         if: always()
         uses: actions/upload-artifact@v4

@@ -4,7 +4,7 @@
 #
 # Usage:
 #   sudo bash bench/install_tools.sh system     Ubuntu packages (every job, not cached)
-#   bash bench/install_tools.sh build           everything else into $BENCH_TOOLS (cached)
+#   bash bench/install_tools.sh build <group>   the tools of one group of jobs into $BENCH_TOOLS (cached)
 #   bash bench/install_tools.sh versions <out>  write the version of every program
 #
 # Layout of $BENCH_TOOLS (default /opt/bench) is the one scripts/bench_tools.sh and
@@ -15,6 +15,7 @@
 set -euo pipefail
 
 B=${BENCH_TOOLS:-/opt/bench}
+SOURCES=$(cd "$(dirname "$0")" && pwd)/sources     # stored copies of tools whose server was down
 
 # --- pinned sources: the only place where versions are set ---------------------
 readonly IQTREE_URL=https://github.com/iqtree/iqtree2/releases/download/v2.4.0/iqtree-2.4.0-Linux-intel.tar.gz
@@ -40,11 +41,20 @@ readonly APT_PACKAGES="build-essential cmake git curl gawk zlib1g-dev libexpat1-
 
 log() { echo "[install $(date -u +%T)] $*"; }
 
-# clone <repo@commit> <folder>: a full clone checked out at the pinned commit
+# clone <repo@commit> <folder>: a full clone checked out at the pinned commit. A stored copy of the
+# repository (sources/<name>.bundle) is used first when there is one. The commit id is a hash of
+# the content, so the copy gives exactly the pinned files. Otherwise the original server is
+# asked, four times at most, with a longer pause before every new try.
 clone() {
-    local url=${1%@*} commit=${1#*@} dir=$2
-    rm -rf "$dir"
-    git clone -q "$url" "$dir"
+    local url=${1%@*} commit=${1#*@} dir=$2 try
+    local copy="$SOURCES/$(basename "$url").bundle"
+    for try in 1 2 3 4; do
+        rm -rf "$dir"
+        if [ -f "$copy" ]; then git clone -q --no-checkout "$copy" "$dir" && break; fi
+        git clone -q --no-checkout "$url" "$dir" && break
+        [ "$try" -lt 4 ] || return 1
+        sleep $((try * ${RETRY_PAUSE:-30}))
+    done
     git -C "$dir" checkout -q "$commit"
 }
 
@@ -174,13 +184,25 @@ install_treeqmc() {  # the build of its README, written to build/tree-qmc (scrip
 readonly STEPS="python_env iqtree mash cdmaws peafowl fswm multispam sans cvtree
     jolytree skmer mashtree aster treeqmc fasttree_name"
 
-# build_all: every program in its own process (so `set -e` stops only that program); a
+# steps_of <group>: the programs one group of jobs needs (the groups of bench/methods.py). A server
+# that is down then stops only the jobs that need its program.
+steps_of() {
+    case $1 in
+        peafowl) echo "python_env peafowl" ;;
+        multispam) echo "python_env multispam" ;;
+        others) echo "$STEPS" ;;
+        *) echo "unknown group: $1" >&2; return 1 ;;
+    esac
+}
+
+# build_all <group>: every program in its own process (so `set -e` stops only that program); a
 # failure is published as its own annotation and the others still build, so one run
 # shows every problem. Any failure fails the build (and nothing is cached).
 build_all() {
     mkdir -p "$B/bin"
-    local step failed="" out
-    for step in $STEPS; do
+    local step failed="" out steps
+    steps=$(steps_of "$1")
+    for step in $steps; do
         log "$step"
         out=$(mktemp)
         if ! bash "$0" step "$step" > "$out" 2>&1; then
@@ -194,21 +216,22 @@ build_all() {
     log "done"
 }
 
-# versions <out>: one line per program, from the programs themselves where they tell it
+# versions <out>: one line per installed program, from the programs themselves where they tell it
 versions() {
     local out=$1
     export PATH="$B/bin:$PATH"
     {
         echo -e "program\tversion"
-        echo -e "iqtree2\t$(iqtree2 --version 2>&1 | grep -m 1 -i version)"
-        echo -e "mash\t$(mash --version)"
-        local r
+        [ ! -e "$B/bin/iqtree2" ] || echo -e "iqtree2\t$(iqtree2 --version 2>&1 | grep -m 1 -i version)"
+        [ ! -e "$B/bin/mash" ] || echo -e "mash\t$(mash --version)"
+        local r name
         for r in "$CDMAWS" "$PEAFOWL" "$FSWM" "$MULTISPAM" "$SANS" "$CVTREE" "$JOLYTREE" \
                  "$FASTME" "$REQ" "$SKMER" "$MASHTREE" "$ASTER" "$TREEQMC"; do
-            echo -e "$(basename "${r%@*}")\tcommit ${r#*@}"
+            name=$(basename "${r%@*}")
+            [ ! -d "$B/$name" ] || echo -e "$name\tcommit ${r#*@}"
         done
         echo -e "biopython\t$("$B/venv/bin/python" -c 'import Bio; print(Bio.__version__)')"
-        echo -e "skmer-python\t$("$B/skmer-venv/bin/pip" freeze | tr '\n' ' ')"
+        [ ! -d "$B/skmer-venv" ] || echo -e "skmer-python\t$("$B/skmer-venv/bin/pip" freeze | tr '\n' ' ')"
         echo -e "java\t$(java -version 2>&1 | head -n 1)"
         echo -e "g++\t$(g++ --version | head -n 1)"
         dpkg-query -W -f '${Package}\t${Version} (Ubuntu package)\n' jellyfish raxml andi phylonium fasttree seqtk quicktree gawk
@@ -217,8 +240,8 @@ versions() {
 
 case ${1:-} in
     system) install_system ;;
-    build) build_all ;;
+    build) build_all "${2:?group: peafowl, multispam or others}" ;;
     step) "install_${2:?program}" ;;                   # one program (used by build_all)
     versions) versions "${2:?output file}" ;;
-    *) echo "usage: $0 system | build | step <program> | versions <out>" >&2; exit 2 ;;
+    *) echo "usage: $0 system | build <group> | step <program> | versions <out>" >&2; exit 2 ;;
 esac

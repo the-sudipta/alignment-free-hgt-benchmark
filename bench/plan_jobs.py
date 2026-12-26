@@ -3,8 +3,9 @@
 A job is (dataset, group). It still has work when one of its runs has no finished run folder
 (done.txt or failed.txt) in the state branch yet. Finished runs are never run again.
 
-Usage: python3 bench/plan_jobs.py <state checkout>   (prints the matrix as JSON; also written
-       to $GITHUB_OUTPUT as `matrix` and `count` when that variable is set)
+Usage: python3 bench/plan_jobs.py <state checkout> [<group> ...]   (every group by default; prints
+       the matrix as JSON; also written to $GITHUB_OUTPUT as `matrix` and `count` when that
+       variable is set)
 """
 import json
 import os
@@ -35,11 +36,11 @@ def run_names(group, simulated):
     return names
 
 
-# Every (dataset, group) with at least one unfinished run.
-def open_jobs(state):
+# Every (dataset, group) with at least one unfinished run, for the given groups.
+def open_jobs(state, groups=GROUPS):
     jobs = []
     for dataset in all_datasets():
-        for group in GROUPS:
+        for group in groups:
             names = run_names(group, is_simulated(dataset))
             if names and not all(finished(state, dataset, n) for n in names):
                 jobs.append({"dataset": dataset, "group": group})
@@ -48,7 +49,11 @@ def open_jobs(state):
 
 # Command line.
 def main():
-    jobs = open_jobs(sys.argv[1])
+    groups = sys.argv[2:] or GROUPS
+    unknown = set(groups) - set(GROUPS)
+    if unknown:
+        sys.exit(f"unknown group: {', '.join(sorted(unknown))}")
+    jobs = open_jobs(sys.argv[1], groups)
     matrix = {"include": jobs}
     print(json.dumps(matrix, indent=1))
     output = os.environ.get("GITHUB_OUTPUT")
