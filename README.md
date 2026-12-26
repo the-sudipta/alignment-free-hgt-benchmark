@@ -21,7 +21,7 @@ first study stays as it is.
 | `metrics/` | Distances between two trees (nRF, nQD, MSD) |
 | `bench/` | Cloud runs: datasets, methods, one run, one job, seals, collecting results; `tools/` holds the method commands |
 | `tests/` | Checks that the code reproduces the earlier benchmark exactly |
-| `results/` | Reports of those checks |
+| `results/` | Reports of those checks, tables and figures of the first study (`analysis/`, `figures/`) and of the follow-up (`followup/`) |
 | `data/manifests/` | Seeds, commands and SHA-256 of every dataset |
 | `earlier/` | Copies of the reused runs and records of our earlier benchmark |
 
@@ -31,7 +31,10 @@ sealed runs, committed by the workflow `.github/workflows/benchmark.yml`.
 Only the Python 3 standard library is needed for the code in this repository. The data are made
 with IQ-TREE 2.4.0 (AliSim).
 
-Archive: the branches `main` (f7bfcaa), `data` (331a615) and `state` (70ebb21), as used for the
-paper, are archived at Zenodo: [doi:10.5281/zenodo.24893322](https://doi.org/10.5281/zenodo.24893322).
+Archive: the three branches are archived at Zenodo. The DOI
+[doi:10.5281/zenodo.24893321](https://doi.org/10.5281/zenodo.24893321) always leads to the newest
+version and lists all others. Version 1.0.0 ([doi:10.5281/zenodo.24893322](https://doi.org/10.5281/zenodo.24893322))
+holds the first study: `main` (f7bfcaa), `data` (331a615) and `state` (70ebb21). Every later
+version also holds the follow-up study: `data` (d74dfd3) and `state` (87084b8).
 
 Licence: MIT (see [LICENSE](LICENSE)).
