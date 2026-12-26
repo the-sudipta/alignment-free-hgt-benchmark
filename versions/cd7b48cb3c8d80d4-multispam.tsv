@@ -1,0 +1,13 @@
+program	version
+multi-SpaM	commit 3230d3f586bc617f71a289813cf28624a0222046
+biopython	1.84
+java	openjdk version "17.0.21.1" 2026-11-17
+g++	g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+andi	0.14-3 (Ubuntu package)
+fasttree	2.1.11-2 (Ubuntu package)
+gawk	1:5.2.1-2ubuntu0.1 (Ubuntu package)
+jellyfish	2.3.1-3build1 (Ubuntu package)
+phylonium	1.7-3 (Ubuntu package)
+quicktree	2.5-6 (Ubuntu package)
+raxml	8.2.13+dfsg-1 (Ubuntu package)
+seqtk	1.4-2 (Ubuntu package)

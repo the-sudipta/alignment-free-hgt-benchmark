@@ -398,3 +398,143 @@ real_streptococcus	peafowl	done	8053	7196	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu
 real_neisseria	fswm	done	82	1266	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
 real_staphylococcus	fswm	done	122	1363	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
 real_streptococcus	fswm	done	56	1097	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r1	multispam	done	976	1406	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	peafowl	done	2556	5721	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	multispam	done	1355	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	peafowl	done	2652	5760	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	multispam	done	1102	1406	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	peafowl	done	2463	5703	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r3	multispam	done	810	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r3	peafowl	done	2276	5776	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r4	multispam	done	759	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r4	peafowl	done	2792	5760	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	multispam	done	1362	1406	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	peafowl	done	1985	5732	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r6	multispam	done	1035	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	peafowl	done	2431	5712	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	multispam	done	1067	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	peafowl	done	2550	5734	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	multispam	done	938	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r8	peafowl	done	2431	5768	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r9	multispam	done	1756	1406	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r9	peafowl	done	2821	5728	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	multispam	done	1043	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	peafowl	done	2541	5741	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	multispam	done	1379	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	peafowl	done	2495	5751	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	multispam	done	925	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r2	peafowl	done	2835	5796	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	multispam	done	953	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r3	peafowl	done	2729	5704	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r4	multispam	done	951	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	peafowl	done	2371	5673	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r5	multispam	done	1339	1406	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r5	peafowl	done	2584	5746	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	multispam	done	942	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r6	peafowl	done	1882	5706	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r7	multispam	done	934	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r7	peafowl	done	2348	5800	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r8	multispam	done	1323	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	peafowl	done	3261	5856	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r9	multispam	done	1335	1406	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r9	peafowl	done	2422	5841	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r1	multispam	done	1031	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	peafowl	done	1803	5722	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	multispam	done	774	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	peafowl	done	2314	5761	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	multispam	done	922	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r2	peafowl	done	2006	5699	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	multispam	done	1342	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	peafowl	done	2460	5779	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	multispam	done	1033	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	peafowl	done	2774	5759	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r5	multispam	done	790	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r5	peafowl	done	1989	5731	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	multispam	done	1797	1406	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	peafowl	done	1713	5714	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	multispam	done	822	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	peafowl	done	2582	5741	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	multispam	done	940	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r8	peafowl	done	2104	5766	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	multispam	done	1034	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r9	peafowl	done	2042	5727	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	multispam	done	965	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	peafowl	done	1969	5738	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	multispam	done	1383	1406	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	peafowl	done	2520	5753	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r2	multispam	done	1029	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	peafowl	done	2656	5795	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	multispam	done	1055	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	peafowl	done	1980	5705	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r4	multispam	done	1344	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	peafowl	done	1846	5671	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	multispam	done	1109	1406	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r5	peafowl	done	1942	5747	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r6	multispam	done	1048	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	peafowl	done	1901	5701	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r7	multispam	done	1055	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	peafowl	done	2534	5803	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r8	multispam	done	1327	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r8	peafowl	done	2926	5858	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r9	multispam	done	1309	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r9	peafowl	done	3240	5841	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	multispam	done	1370	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	peafowl	done	2586	5660	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	multispam	done	1233	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	peafowl	done	2615	5674	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	multispam	done	1198	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	peafowl	done	2732	5718	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	multispam	done	1783	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	peafowl	done	2317	5638	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	multispam	done	1367	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	peafowl	done	2244	5624	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	multispam	done	2119	1406	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	peafowl	done	1911	5680	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	multispam	done	1279	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	peafowl	done	1815	5637	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	multispam	done	1229	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	peafowl	done	2695	5730	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	multispam	done	1248	1406	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	peafowl	done	3036	5769	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	multispam	done	1256	1406	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	peafowl	done	2694	5752	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	multispam	done	1297	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	peafowl	done	2389	5661	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	multispam	done	1216	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	peafowl	done	2508	5679	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	multispam	done	1326	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	peafowl	done	2681	5719	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	multispam	done	2166	1406	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	peafowl	done	2225	5638	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	multispam	done	1750	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	peafowl	done	2552	5621	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	multispam	done	1765	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	peafowl	done	1806	5682	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	multispam	done	1377	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	peafowl	done	1814	5630	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	multispam	done	1335	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	peafowl	done	2351	5729	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	multispam	done	1308	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	peafowl	done	3026	5766	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	multispam	done	1412	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	peafowl	done	2572	5751	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	multispam	done	960	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r1	peafowl	done	2613	5736	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	multispam	done	950	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r10	peafowl	done	2441	5753	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	multispam	done	1124	1406	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	peafowl	done	2840	5794	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r3	multispam	done	1354	1406	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r3	peafowl	done	2421	5704	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	multispam	done	809	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	peafowl	done	1949	5673	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r5	multispam	done	1339	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	peafowl	done	2269	5747	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	multispam	done	1320	1406	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	peafowl	done	2256	5703	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r7	multispam	done	961	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	peafowl	done	2748	5802	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	multispam	done	952	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r8	peafowl	done	2612	5859	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	multispam	done	787	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r9	peafowl	done	2525	5842	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
