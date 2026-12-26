@@ -170,3 +170,7 @@ closed, and we do not know when it will open.
    registered commits and report any difference here.
 
 The datasets, methods, commands, settings, limits and analyses do not change.
+
+**Outcome of the test (27 December 2026, before JolyTree ran on the new datasets).** The tree and
+the printed output were equal to the sealed ones in all 23 datasets (workflow run 51998234347). The
+release is therefore used for the 70 new datasets.
