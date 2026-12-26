@@ -12,7 +12,8 @@ before the runs they concern.
 **Follow-up study: [PROTOCOL_FOLLOWUP.md](PROTOCOL_FOLLOWUP.md).** It tests directional against
 random transfer again, on 20 new pairs of datasets, and adds harder settings. It is registered at
 the Open Science Framework ([doi:10.17605/OSF.IO/F4KU9](https://doi.org/10.17605/OSF.IO/F4KU9), 26 December 2026). `sim/make_followup_data.sh`
-makes its datasets and `analysis/followup.py` holds its analysis. The first study stays as it is.
+makes its datasets, `analysis/followup.py` holds its analysis and `results/followup/` its results. The
+first study stays as it is.
 
 | Folder | Feature |
 |---|---|

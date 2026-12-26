@@ -1,0 +1,5 @@
+run	pairs	left_out	higher	equal	lower	median_difference	ci95_low	ci95_high	hodges_lehmann
+iqtree_true	20	0	9	11	0	0.000000	0.000000	0.037040	0.018520
+caster_site	20	0	14	6	0	0.037040	0.018520	0.074070	0.055555
+treeqmc	20	0	1	19	0	0.000000	0.000000	0.000000	0.000000
+wtreeqmc	20	0	2	18	0	0.000000	0.000000	0.000000	0.000000
