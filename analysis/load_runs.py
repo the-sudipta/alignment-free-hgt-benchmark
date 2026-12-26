@@ -23,12 +23,15 @@ REFERENCES = ["iqtree_true", "caster_site", "treeqmc", "wtreeqmc"]
 EXTRA = ["sans_tuned"]
 AFPROJECT = ["fish_mito", "ecoli", "ecoli_shigella_hgt", "yersinia_hgt", "sim_hgt_0", "sim_hgt_250",
              "sim_hgt_500", "sim_hgt_750", "sim_hgt_1000"]
+FOLLOWUP = ("e1_", "e2_")      # datasets of PROTOCOL_FOLLOWUP.md, analysed by analysis/followup.py only
 
 
 # The condition (group of datasets) of a dataset id.
 def condition(dataset):
     if dataset in AFPROJECT:
         return "afproject"
+    if dataset.startswith(FOLLOWUP):
+        return dataset[3:].rsplit("_r", 1)[0]          # e1_rd020_r1 -> rd020
     if dataset.startswith("real_"):
         return dataset
     if dataset.startswith("hgt_"):
@@ -40,7 +43,7 @@ def condition(dataset):
 def true_tree(dataset):
     if dataset.startswith("real_"):
         return os.path.join(REPO, "data", "manifests", "real", "trees", dataset + ".nwk")
-    if dataset.startswith(("hgt_hw", "hgt_h060", "hgt_h080")):
+    if dataset.startswith(("hgt_hw", "hgt_h060", "hgt_h080") + FOLLOWUP):
         return os.path.join(REPO, "data", "manifests", "trees", dataset + ".nwk")
     earlier = os.path.join(REPO, "earlier", "data")
     if dataset.startswith("sim_hgt_"):
@@ -77,10 +80,13 @@ def row_of(dataset, run, folder):
             "nrf": nrf, "nqd": nqd}
 
 
-# Every run folder below results/<dataset>/<run>/ of one folder.
-def rows_of_folder(results):
+# Every run folder below results/<dataset>/<run>/ of one folder: those of the first study, or
+# (followup=True) those of the follow-up study. The two are never mixed.
+def rows_of_folder(results, followup=False):
     rows = []
     for dataset in sorted(os.listdir(results)):
+        if dataset.startswith(FOLLOWUP) != followup:
+            continue
         if dataset in ("tuning", "speed") or not os.path.isdir(os.path.join(results, dataset)):
             continue
         for run in sorted(os.listdir(os.path.join(results, dataset))):

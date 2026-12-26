@@ -6,6 +6,7 @@ keeps the length of its own branch, so the total branch length stays the same.
 
   random  - every transferred gene gets its own random SPR (the earlier transfer series)
   highway - every transferred gene gets the same SPR: one recipient leaf moved next to one donor
+            (or one of several such highways, each with its own recipient and donor)
 """
 import decimal
 
@@ -142,6 +143,18 @@ def choose_highway(species, rng, min_changed=2):
         tree, _, _ = highway_transfer(species, recipient, donor)
         if len(base - set(tree.splits())) >= min_changed:
             return recipient, donor
+
+
+# Draw several highways that share no genome. The first one is the pair that choose_highway
+# alone would draw; a later pair is drawn again while it holds a genome of an earlier one.
+def choose_highways(species, rng, count):
+    pairs, used = [], set()
+    while len(pairs) < count:
+        pair = choose_highway(species, rng)
+        if used.isdisjoint(pair):
+            pairs.append(pair)
+            used.update(pair)
+    return pairs
 
 
 # Which genes get a transfer: exactly round(genes x fraction) distinct genes (0-based, sorted).
