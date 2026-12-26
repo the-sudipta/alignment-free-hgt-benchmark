@@ -147,3 +147,26 @@ is still closed.
    datasets when its pinned version can be downloaded again.
 
 The datasets, methods, versions, commits, commands, settings, limits and analyses do not change.
+
+### Amendment 3 (27 December 2026; before JolyTree ran on the new datasets)
+
+**What had been done or seen when this was written.** All 1,190 runs of the other methods and of
+the references on the new datasets are finished and sealed (workflow runs 51938694984 and
+51969944392). None failed. Only the number of runs, their files and their seals were checked. No
+tree and no error value of the new datasets was looked at. The server of JolyTree and REQ is still
+closed, and we do not know when it will open.
+
+1. **Source of JolyTree and REQ.** The registered commits (JolyTree ffbff7b9, REQ a5280404) cannot be
+   downloaded. We use the release archives of the same programs instead: JolyTree 2.1 (commit
+   6bdc780b) and REQ 1.3.190304ac (commit 69575d3f). They are stored in `bench/tools/sources/` with
+   their origin and SHA-256. FastME, Mash and the command stay as registered. REQ only has to be
+   present, because the option `-x` switches its use off.
+2. **Test before use.** The commits differ, so we test the release first. The workflow
+   `check-jolytree.yml` runs it on all 23 datasets of the first study that have a sealed JolyTree
+   run. JolyTree uses fixed random seeds. The release is used only if the tree and the printed
+   output (word length, sketch size and tree length to 12 digits) equal the sealed ones byte by byte
+   in all 23 datasets. Otherwise JolyTree waits for its server.
+3. **Later check.** When the server is open again, we compare the files of the release with the
+   registered commits and report any difference here.
+
+The datasets, methods, commands, settings, limits and analyses do not change.

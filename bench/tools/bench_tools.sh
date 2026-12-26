@@ -119,7 +119,7 @@ cvtree) # CVTree 3 (Hao method), nucleotide genomes; default K list 5 6 7 -> the
     (cd "$w/cv" && run "$B/cvtree/build/bin/cvtree" -G . -g fna -i list -k "$k" -m Hao -t "$w/cv.nwk" -q) > "$out/stdout.txt" 2> "$out/stderr.txt" &&
     cp "$w/cv.nwk" "$out/tree.nwk" ;;
 jolytree) # JolyTree 2.1, defaults (k and sketch size estimated; BME tree; no branch support needed)
-    record "JolyTree commit $(cd $B/JolyTree && git rev-parse --short HEAD); FastME commit $(cd $B/FastME && git rev-parse --short HEAD); REQ commit $(cd $B/REQ && git rev-parse --short HEAD)" "JolyTree.sh -i genomes -b jt -t $T -x"
+    record "JolyTree $(cat $B/JolyTree/SOURCE_ID); FastME commit $(cd $B/FastME && git rev-parse --short HEAD); REQ $(cat $B/REQ/SOURCE_ID)" "JolyTree.sh -i genomes -b jt -t $T -x"
     (cd "$w" && run bash "$B/JolyTree/JolyTree.sh" -i genomes -b jt -t $T -x) > "$out/stdout.txt" 2> "$out/stderr.txt" &&
     cp "$w/jt.nwk" "$out/tree.nwk" ;;
 skmer) # Skmer, defaults k = 31, sketch size 100,000; distances; NJ

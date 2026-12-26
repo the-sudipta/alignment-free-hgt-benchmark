@@ -1,0 +1,36 @@
+name: Check JolyTree
+
+# Runs the stored JolyTree release on the 23 datasets of the first study and compares its trees
+# with the sealed ones (PROTOCOL_FOLLOWUP.md, Amendment 3). It reads the branch `state` only.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ubuntu packages
+        run: sudo bash bench/tools/install_tools.sh system
+      - name: Build the tools
+        run: |
+          sudo mkdir -p /opt/bench && sudo chown "$USER" /opt/bench
+          bash bench/logged.sh "Build the tools" bash bench/tools/install_tools.sh build jolytree
+      - name: Check
+        run: |
+          export PATH="/opt/bench/bin:$PATH"
+          git fetch -q --no-tags --depth 1 origin "+refs/heads/state:refs/remotes/origin/state"
+          git worktree add -q --detach "$RUNNER_TEMP/state" origin/state
+          bash bench/logged.sh "Check" python3 bench/check_jolytree.py "$RUNNER_TEMP/state" "$RUNNER_TEMP/out" "$RUNNER_TEMP/scratch"
+      - name: Keep the output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jolytree-check
+          path: ${{ runner.temp }}/out
+          if-no-files-found: ignore

@@ -15,7 +15,7 @@
 set -euo pipefail
 
 B=${BENCH_TOOLS:-/opt/bench}
-SOURCES=$(cd "$(dirname "$0")" && pwd)/sources     # stored copies of tools whose server was down
+SOURCES=$(cd "$(dirname "$0")" && pwd)/sources     # stored releases of tools whose server was down
 
 # --- pinned sources: the only place where versions are set ---------------------
 readonly IQTREE_URL=https://github.com/iqtree/iqtree2/releases/download/v2.4.0/iqtree-2.4.0-Linux-intel.tar.gz
@@ -27,9 +27,12 @@ readonly FSWM=https://github.com/burkhard-morgenstern/FSWM@59efdc6d165c31e57eb8f
 readonly MULTISPAM=https://github.com/tdencker/multi-SpaM@3230d3f586bc617f71a289813cf28624a0222046
 readonly SANS=https://github.com/gi-bielefeld/sans@3d3cdd973edebfeec105ce98fb0342ce7296624f
 readonly CVTREE=https://github.com/ghzuo/cvtree@575ba9be8c7ca39e95c3c19568f65791e803f3a8
-readonly JOLYTREE=https://gitlab.pasteur.fr/GIPhy/JolyTree@ffbff7b9
+# JolyTree and REQ: stored releases, because their server was closed (PROTOCOL_FOLLOWUP.md, Amendment 3)
+readonly JOLYTREE=JolyTree-2.1.tar.gz
+readonly JOLYTREE_SHA256=e3af4675c564e7d77bc104ae63f473dd1cdd7be6a82c883db70e7599acfb763b
 readonly FASTME=https://gite.lirmm.fr/atgc/FastME@08e2150495640a45b89fb816edd894bec8219186
-readonly REQ=https://gitlab.pasteur.fr/GIPhy/REQ@a5280404
+readonly REQ=REQ-v1.3.190304ac.tar.gz
+readonly REQ_SHA256=f01d6c1664e3a5e633f1ce30e2aaa28ef157158952c1427b95ab1e9dd365a538
 readonly SKMER=https://github.com/shahab-sarmashghi/Skmer@ea948d3a00bbbcdb21a6faac13d4bedef2a60d48
 readonly MASHTREE=https://github.com/lskatz/mashtree@c0853a86cf52ee4e47c83c6194c747cb9b9dbf5f
 readonly ASTER=https://github.com/chaoszhang/ASTER@db2b3e95da5bb0318b933afe1a144eb943ef7cbf
@@ -41,21 +44,26 @@ readonly APT_PACKAGES="build-essential cmake git curl gawk zlib1g-dev libexpat1-
 
 log() { echo "[install $(date -u +%T)] $*"; }
 
-# clone <repo@commit> <folder>: a full clone checked out at the pinned commit. A stored copy of the
-# repository (sources/<name>.bundle) is used first when there is one. The commit id is a hash of
-# the content, so the copy gives exactly the pinned files. Otherwise the original server is
-# asked, four times at most, with a longer pause before every new try.
+# clone <repo@commit> <folder>: a full clone checked out at the pinned commit. The server is
+# asked four times at most, with a longer pause before every new try.
 clone() {
     local url=${1%@*} commit=${1#*@} dir=$2 try
-    local copy="$SOURCES/$(basename "$url").bundle"
     for try in 1 2 3 4; do
         rm -rf "$dir"
-        if [ -f "$copy" ]; then git clone -q --no-checkout "$copy" "$dir" && break; fi
         git clone -q --no-checkout "$url" "$dir" && break
         [ "$try" -lt 4 ] || return 1
         sleep $((try * ${RETRY_PAUSE:-30}))
     done
     git -C "$dir" checkout -q "$commit"
+}
+
+# unpack_release <archive> <sha256> <folder>: unpack a stored release after checking its SHA-256;
+# SOURCE_ID names the release and the commit that its archive names.
+unpack_release() {
+    echo "$2  $SOURCES/$1" | sha256sum -c --quiet -
+    rm -rf "$3" && mkdir -p "$3"
+    tar -xzf "$SOURCES/$1" -C "$3" --strip-components=1
+    echo "release ${1%.tar.gz} (commit $(gzip -dc "$SOURCES/$1" | git get-tar-commit-id | cut -c1-8))" > "$3/SOURCE_ID"
 }
 
 # fetch <url> <file> <sha256 or empty>: download and check the SHA-256 when it is pinned
@@ -141,7 +149,7 @@ install_fastme() {  # JolyTree's tree builder
 }
 
 install_req() {  # JolyTree checks for REQ even with -x; a Java program, run through a wrapper
-    clone "$REQ" "$B/REQ"
+    unpack_release "$REQ" "$REQ_SHA256" "$B/REQ"
     (cd "$B/REQ/src" && javac REQ.java && printf 'Main-Class: REQ\n' > MANIFEST.MF && jar cfm REQ.jar MANIFEST.MF ./*.class)
     printf '#!/bin/sh\nexec java -jar %s "$@"\n' "$B/REQ/src/REQ.jar" > "$B/bin/REQ"
     chmod +x "$B/bin/REQ"
@@ -150,7 +158,7 @@ install_req() {  # JolyTree checks for REQ even with -x; a Java program, run thr
 install_jolytree() {
     install_fastme
     install_req
-    clone "$JOLYTREE" "$B/JolyTree"
+    unpack_release "$JOLYTREE" "$JOLYTREE_SHA256" "$B/JolyTree"
     chmod +x "$B/JolyTree/JolyTree.sh"
 }
 
@@ -226,10 +234,13 @@ versions() {
         [ ! -e "$B/bin/iqtree2" ] || echo -e "iqtree2\t$(iqtree2 --version 2>&1 | grep -m 1 -i version)"
         [ ! -e "$B/bin/mash" ] || echo -e "mash\t$(mash --version)"
         local r name
-        for r in "$CDMAWS" "$PEAFOWL" "$FSWM" "$MULTISPAM" "$SANS" "$CVTREE" "$JOLYTREE" \
-                 "$FASTME" "$REQ" "$SKMER" "$MASHTREE" "$ASTER" "$TREEQMC"; do
+        for r in "$CDMAWS" "$PEAFOWL" "$FSWM" "$MULTISPAM" "$SANS" "$CVTREE" \
+                 "$FASTME" "$SKMER" "$MASHTREE" "$ASTER" "$TREEQMC"; do
             name=$(basename "${r%@*}")
             [ ! -d "$B/$name" ] || echo -e "$name\tcommit ${r#*@}"
+        done
+        for name in JolyTree REQ; do
+            [ ! -e "$B/$name/SOURCE_ID" ] || echo -e "$name\t$(cat "$B/$name/SOURCE_ID")"
         done
         echo -e "biopython\t$("$B/venv/bin/python" -c 'import Bio; print(Bio.__version__)')"
         [ ! -d "$B/skmer-venv" ] || echo -e "skmer-python\t$("$B/skmer-venv/bin/pip" freeze | tr '\n' ' ')"

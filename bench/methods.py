@@ -2,7 +2,7 @@
 
 The method table is bench/config/methods.tsv. Each dataset is run by four jobs, so that no job
 comes near GitHub's limit of 6 hours: one for Peafowl, one for Multi-SpaM (the two slowest
-tools), one for JolyTree (its server can be closed, PROTOCOL_FOLLOWUP.md, Amendment 2) and one for
+tools), one for JolyTree (PROTOCOL_FOLLOWUP.md, Amendment 2) and one for
 all the other tools and the alignment-based references.
 """
 import csv
