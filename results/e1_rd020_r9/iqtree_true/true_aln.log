@@ -1,0 +1,220 @@
+IQ-TREE multicore version 2.4.0 for Linux x86 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    ip-10-0-131-9 (AVX512, FMA3, 15 GB RAM)
+Command: iqtree2 -s /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/simulated/e1_rd020_r9/sequences.fasta -m MFP -nt 4 -seed 1 --prefix true_aln -redo
+Seed:    1 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec 26 16:31:35 2026
+Kernel:  AVX+FMA - 4 threads (4 CPU cores detected)
+
+Reading alignment file /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/simulated/e1_rd020_r9/sequences.fasta ... Fasta format detected
+Reading fasta file: done in 0.185003 secs using 83.14% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 30 sequences with 1000000 columns, 45463 distinct patterns
+210312 parsimony-informative, 196486 singleton sites, 593202 constant sites
+     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00279313 secs using 413.9% CPU
+   1  T1     0.00%    passed     98.65%
+   2  T2     0.00%    passed     97.85%
+   3  T15    0.00%    passed     97.85%
+   4  T17    0.00%    passed     95.97%
+   5  T12    0.00%    passed     99.51%
+   6  T6     0.00%    passed     98.41%
+   7  T26    0.00%    passed     97.76%
+   8  T25    0.00%    passed     99.85%
+   9  T23    0.00%    passed     96.80%
+  10  T8     0.00%    passed     99.60%
+  11  T5     0.00%    passed     99.57%
+  12  T3     0.00%    passed     98.93%
+  13  T20    0.00%    passed     90.41%
+  14  T9     0.00%    passed     99.11%
+  15  T27    0.00%    passed     96.46%
+  16  T14    0.00%    passed     98.94%
+  17  T24    0.00%    passed     99.25%
+  18  T16    0.00%    passed     99.82%
+  19  T29    0.00%    passed     97.90%
+  20  T19    0.00%    passed     87.47%
+  21  T13    0.00%    passed     99.43%
+  22  T21    0.00%    passed     99.42%
+  23  T18    0.00%    passed     99.08%
+  24  T10    0.00%    passed     97.88%
+  25  T30    0.00%    passed     98.59%
+  26  T4     0.00%    passed     94.99%
+  27  T22    0.00%    passed     96.80%
+  28  T28    0.00%    passed     97.50%
+  29  T11    0.00%    passed     93.97%
+  30  T7     0.00%    passed     99.13%
+****  TOTAL    0.00%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: minimal branch length is reduced to 0.000000100000 for long alignment
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.183 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -4755077.258
+2. Current log-likelihood: -4755072.613
+3. Current log-likelihood: -4755068.057
+4. Current log-likelihood: -4755063.688
+5. Current log-likelihood: -4755059.498
+6. Current log-likelihood: -4755055.479
+7. Current log-likelihood: -4755051.622
+8. Current log-likelihood: -4755047.920
+9. Current log-likelihood: -4755044.365
+10. Current log-likelihood: -4755040.950
+11. Current log-likelihood: -4755037.667
+12. Current log-likelihood: -4755034.511
+13. Current log-likelihood: -4755031.476
+14. Current log-likelihood: -4755028.555
+15. Current log-likelihood: -4755025.745
+16. Current log-likelihood: -4755023.039
+17. Current log-likelihood: -4755020.434
+18. Current log-likelihood: -4755017.924
+19. Current log-likelihood: -4755015.505
+20. Current log-likelihood: -4755013.173
+21. Current log-likelihood: -4755010.925
+22. Current log-likelihood: -4755008.757
+23. Current log-likelihood: -4755006.666
+24. Current log-likelihood: -4755004.647
+25. Current log-likelihood: -4755002.699
+26. Current log-likelihood: -4755000.818
+27. Current log-likelihood: -4754999.001
+28. Current log-likelihood: -4754997.247
+29. Current log-likelihood: -4754995.551
+30. Current log-likelihood: -4754993.912
+31. Current log-likelihood: -4754992.328
+32. Current log-likelihood: -4754990.797
+33. Current log-likelihood: -4754989.316
+34. Current log-likelihood: -4754987.883
+35. Current log-likelihood: -4754986.497
+36. Current log-likelihood: -4754985.155
+37. Current log-likelihood: -4754983.856
+38. Current log-likelihood: -4754982.599
+39. Current log-likelihood: -4754981.382
+40. Current log-likelihood: -4754980.203
+41. Current log-likelihood: -4754979.061
+42. Current log-likelihood: -4754977.954
+43. Current log-likelihood: -4754976.882
+44. Current log-likelihood: -4754975.843
+45. Current log-likelihood: -4754974.835
+Optimal log-likelihood: -4754973.839
+Rate parameters:  A-C: 0.99609  A-G: 0.99372  A-T: 0.99344  C-G: 0.99628  C-T: 0.99316  G-T: 1.00000
+Base frequencies:  A: 0.251  C: 0.250  G: 0.250  T: 0.249
+Proportion of invariable sites: 0.070
+Gamma shape alpha: 998.436
+Parameters optimization took 45 rounds (17.586 sec)
+Time for fast ML tree search: 46.355 seconds
+
+NOTE: ModelFinder requires 442 MB RAM!
+ModelFinder will test up to 484 DNA models (sample size: 1000000 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         4755171.423  65  9510472.846  9510472.854  9511240.854
+  2  GTR+F+I       4754938.599  66  9510009.199  9510009.208  9510789.022
+  3  GTR+F+G4      4754910.826  66  9509953.652  9509953.661  9510733.476
+  4  GTR+F+I+G4    4754941.170  67  9510016.340  9510016.349  9510807.979
+  5  GTR+F+R2      4754910.696  67  9509955.393  9509955.402  9510747.032
+  6  GTR+F+R3      4754910.671  69  9509959.342  9509959.352  9510774.613
+ 14  GTR+F+I+R2    4754944.664  68  9510025.327  9510025.337  9510828.782
+ 15  GTR+F+I+R3    4754943.164  70  9510026.328  9510026.338  9510853.414
+ 25  SYM+G4        4754911.379  63  9509948.758  9509948.766  9510693.135
+ 47  TVM+F+G4      4754910.880  65  9509951.761  9509951.769  9510719.769
+ 69  TVMe+G4       4754911.728  62  9509947.456  9509947.464  9510680.018
+ 91  TIM3+F+G4     4754911.674  64  9509951.348  9509951.357  9510707.541
+113  TIM3e+G4      4754911.897  61  9509945.794  9509945.801  9510666.540
+135  TIM2+F+G4     4754911.264  64  9509950.528  9509950.536  9510706.721
+157  TIM2e+G4      4754911.770  61  9509945.540  9509945.548  9510666.286
+179  TIM+F+G4      4754911.305  64  9509950.609  9509950.617  9510706.802
+201  TIMe+G4       4754911.502  61  9509945.004  9509945.011  9510665.750
+223  TPM3u+F+G4    4754911.678  63  9509949.356  9509949.364  9510693.733
+245  TPM3+G4       4754912.268  60  9509944.535  9509944.543  9510653.466
+267  TPM2u+F+G4    4754911.261  63  9509948.521  9509948.529  9510692.898
+289  TPM2+G4       4754912.138  60  9509944.276  9509944.283  9510653.206
+311  K3Pu+F+G4     4754911.303  63  9509948.606  9509948.614  9510692.983
+333  K3P+G4        4754911.869  60  9509943.738  9509943.745  9510652.668
+355  TN+F+G4       4754911.677  63  9509949.354  9509949.362  9510693.731
+377  TNe+G4        4754911.901  60  9509943.803  9509943.810  9510652.734
+399  HKY+F+G4      4754911.684  62  9509947.367  9509947.375  9510679.929
+421  K2P+G4        4754912.264  59  9509942.529  9509942.536  9510639.644
+443  F81+F+G4      4754912.180  61  9509946.361  9509946.368  9510667.107
+465  JC+G4         4754912.759  58  9509941.519  9509941.526  9510626.818
+Akaike Information Criterion:           JC+G4
+Corrected Akaike Information Criterion: JC+G4
+Bayesian Information Criterion:         JC+G4
+Best-fit model: JC+G4 chosen according to BIC
+
+All model information printed to true_aln.model.gz
+CPU time for ModelFinder: 618.844 seconds (0h:10m:18s)
+Wall-clock time for ModelFinder: 157.122 seconds (0h:2m:37s)
+
+NOTE: 176 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -4754912.759
+Optimal log-likelihood: -4754912.759
+Rate parameters:  A-C: 1.00000  A-G: 1.00000  A-T: 1.00000  C-G: 1.00000  C-T: 1.00000  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Gamma shape alpha: 13.110
+Parameters optimization took 1 rounds (0.313 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0160277 secs using 398.5% CPU
+Computing ML distances took 0.019858 sec (of wall-clock time) 0.079675 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000290474 secs
+Computing RapidNJ tree took 0.009422 sec (of wall-clock time) 0.007231 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -4777163.028
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 33.945 second
+Computing log-likelihood of 98 initial trees ... 9.098 seconds
+Current best score: -4754912.759
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -4754912.759
+Iteration 10 / LogL: -4754912.797 / Time: 0h:3m:30s
+Iteration 20 / LogL: -4754912.761 / Time: 0h:3m:42s
+Finish initializing candidate tree set (1)
+Current best tree score: -4754912.759 / CPU time: 64.263
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -4754917.183 / Time: 0h:3m:55s (0h:3m:11s left)
+Iteration 40 / LogL: -4754917.158 / Time: 0h:4m:8s (0h:2m:22s left)
+Iteration 50 / LogL: -4754912.761 / Time: 0h:4m:21s (0h:1m:48s left)
+Iteration 60 / LogL: -4754912.857 / Time: 0h:4m:33s (0h:1m:20s left)
+Iteration 70 / LogL: -4754918.514 / Time: 0h:4m:46s (0h:0m:58s left)
+Iteration 80 / LogL: -4754912.770 / Time: 0h:4m:59s (0h:0m:37s left)
+Iteration 90 / LogL: -4754913.132 / Time: 0h:5m:13s (0h:0m:19s left)
+Iteration 100 / LogL: -4754914.710 / Time: 0h:5m:26s (0h:0m:1s left)
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:5m:29s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -4754912.759
+Optimal log-likelihood: -4754912.759
+Rate parameters:  A-C: 1.00000  A-G: 1.00000  A-T: 1.00000  C-G: 1.00000  C-T: 1.00000  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Gamma shape alpha: 13.110
+Parameters optimization took 1 rounds (0.301 sec)
+BEST SCORE FOUND : -4754912.759
+Total tree length: 0.533
+
+Total number of iterations: 102
+CPU time used for tree search: 591.239 sec (0h:9m:51s)
+Wall-clock time used for tree search: 171.372 sec (0h:2m:51s)
+Total CPU time used: 1214.646 sec (0h:20m:14s)
+Total wall-clock time used: 329.667 sec (0h:5m:29s)
+
+Analysis results written to: 
+  IQ-TREE report:                true_aln.iqtree
+  Maximum-likelihood tree:       true_aln.treefile
+  Likelihood distances:          true_aln.mldist
+  Screen log file:               true_aln.log
+
+Date and Time: Sat Dec 26 16:37:06 2026

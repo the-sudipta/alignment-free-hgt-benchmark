@@ -1,0 +1,1 @@
+fswm -k 12 -t 4 short.fasta (taxa named s1..sN, real names put back); NJ (Biopython 1.84)

@@ -538,3 +538,1053 @@ e2_hw3x040_r8	multispam	done	952	1406	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 2
 e2_hw3x040_r8	peafowl	done	2612	5859	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
 e2_hw3x040_r9	multispam	done	787	1406	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
 e2_hw3x040_r9	peafowl	done	2525	5842	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r1	andi	done	7	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	cdmaws	done	54	1670	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	cvtree	done	2	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	fswm	done	32	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	sans	done	5	348	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	sans_tuned	done	4	219	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	skmer	done	4	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	iqtree_true	done	317	344	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	fasttree_genes	done	187	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	caster_site	done	53	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r1	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	andi	done	8	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	cdmaws	done	62	1670	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	fswm	done	35	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	sans	done	6	354	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	sans_tuned	done	5	233	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	skmer	done	5	112	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	iqtree_true	done	371	312	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	fasttree_genes	done	232	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	caster_site	done	71	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r10	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	andi	done	7	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	cdmaws	done	55	1670	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	fswm	done	41	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	mashtree	done	1	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	phylonium	done	1	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	sans	done	6	342	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	sans_tuned	done	4	215	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	skmer	done	5	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	iqtree_true	done	364	339	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	fasttree_genes	done	245	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	caster_site	done	71	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r2	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r3	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	cdmaws	done	51	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	fswm	done	27	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	sans	done	7	360	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	sans_tuned	done	5	235	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	skmer	done	3	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	iqtree_true	done	404	390	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	fasttree_genes	done	173	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	caster_site	done	55	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r3	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	andi	done	6	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	cdmaws	done	47	1671	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	fswm	done	25	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	sans	done	6	351	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	sans_tuned	done	4	233	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	skmer	done	3	111	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	iqtree_true	done	362	395	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	fasttree_genes	done	171	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	caster_site	done	63	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r4	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r5	andi	done	8	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	cdmaws	done	59	1670	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	fswm	done	40	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	phylonium	done	1	114	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	sans	done	7	354	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	sans_tuned	done	5	230	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	skmer	done	5	112	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	iqtree_true	done	290	288	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	fasttree_genes	done	245	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	caster_site	done	70	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r5	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	andi	done	8	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	cdmaws	done	56	1670	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	fswm	done	36	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	mashtree	done	1	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	phylonium	done	1	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	sans	done	6	343	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	sans_tuned	done	4	220	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	skmer	done	5	111	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	iqtree_true	done	379	368	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	fasttree_genes	done	242	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	caster_site	done	81	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r6	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	andi	done	8	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	cdmaws	done	62	1669	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	fswm	done	36	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	sans	done	6	348	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	sans_tuned	done	5	226	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	skmer	done	4	112	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	iqtree_true	done	431	375	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	fasttree_genes	done	232	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	caster_site	done	66	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r7	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	andi	done	8	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	cdmaws	done	56	1670	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	fswm	done	31	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	sans	done	7	365	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	sans_tuned	done	5	239	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	skmer	done	4	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	iqtree_true	done	366	383	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	fasttree_genes	done	190	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	caster_site	done	70	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r8	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw020_r9	andi	done	6	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	cdmaws	done	46	1669	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	fswm	done	29	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	sans	done	6	342	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	sans_tuned	done	4	223	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	skmer	done	4	112	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	iqtree_true	done	302	345	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	fasttree_genes	done	173	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	caster_site	done	48	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw020_r9	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r1	andi	done	7	203	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	cdmaws	done	55	1669	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	cvtree	done	2	30	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	fswm	done	30	523	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	mash	done	1	31	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	mashtree	done	1	35	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	phylonium	done	1	115	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	sans	done	7	354	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	sans_tuned	done	5	227	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	skmer	done	4	114	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	iqtree_true	done	360	373	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	fasttree_genes	done	181	8	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	caster_site	done	44	22	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	treeqmc	done	1	26	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r1	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	andi	done	8	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	cdmaws	done	59	1670	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	fswm	done	37	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	phylonium	done	2	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	sans	done	6	348	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	sans_tuned	done	5	236	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	skmer	done	5	112	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	iqtree_true	done	407	386	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	fasttree_genes	done	247	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	caster_site	done	92	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r10	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	andi	done	8	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	cdmaws	done	57	1669	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	fswm	done	37	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	phylonium	done	1	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	sans	done	6	374	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	sans_tuned	done	5	246	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	skmer	done	5	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	iqtree_true	done	477	366	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	fasttree_genes	done	248	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	caster_site	done	88	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r2	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	andi	done	5	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	cdmaws	done	51	1670	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	cvtree	done	2	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	fswm	done	34	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	sans	done	5	336	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	sans_tuned	done	4	213	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	skmer	done	4	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	iqtree_true	done	217	267	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	fasttree_genes	done	192	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	caster_site	done	50	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r3	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r4	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	cdmaws	done	48	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	fswm	done	29	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	sans	done	5	318	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	sans_tuned	done	4	207	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	skmer	done	3	111	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	iqtree_true	done	319	305	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	fasttree_genes	done	170	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	caster_site	done	49	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r4	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	cdmaws	done	52	1669	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	fswm	done	29	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	sans	done	6	347	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	sans_tuned	done	4	229	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	skmer	done	3	112	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	iqtree_true	done	349	370	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	fasttree_genes	done	175	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	caster_site	done	54	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r5	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r6	andi	done	6	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	cdmaws	done	56	1670	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	fswm	done	38	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	sans	done	6	343	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	sans_tuned	done	4	224	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	skmer	done	4	112	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	iqtree_true	done	238	265	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	fasttree_genes	done	213	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	caster_site	done	51	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r6	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	andi	done	8	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	cdmaws	done	60	1669	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	fswm	done	41	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	phylonium	done	2	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	sans	done	6	369	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	sans_tuned	done	5	242	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	skmer	done	5	112	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	iqtree_true	done	508	367	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	fasttree_genes	done	250	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	caster_site	done	74	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r7	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	andi	done	8	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	cdmaws	done	48	1669	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	cvtree	done	2	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	fswm	done	19	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	sans	done	5	394	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	sans_tuned	done	4	262	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	skmer	done	3	112	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	iqtree_true	done	466	432	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	fasttree_genes	done	140	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	caster_site	done	43	22	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r8	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_hw040_r9	andi	done	8	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	cdmaws	done	53	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	fswm	done	24	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	sans	done	7	385	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	sans_tuned	done	5	260	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	skmer	done	4	111	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	iqtree_true	done	447	423	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	fasttree_genes	done	174	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	caster_site	done	70	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_hw040_r9	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r1	andi	done	7	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	cdmaws	done	58	1669	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	fswm	done	43	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	phylonium	done	1	114	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	sans	done	6	349	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	sans_tuned	done	4	220	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	skmer	done	5	114	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	iqtree_true	done	380	366	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	fasttree_genes	done	243	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	caster_site	done	62	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r1	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	andi	done	7	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	cdmaws	done	52	1671	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	fswm	done	30	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	sans	done	6	358	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	sans_tuned	done	4	235	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	skmer	done	4	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	iqtree_true	done	352	397	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	fasttree_genes	done	192	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	caster_site	done	64	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r10	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	andi	done	9	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	cdmaws	done	69	1669	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	fswm	done	39	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	sans	done	7	343	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	sans_tuned	done	6	213	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	skmer	done	5	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	iqtree_true	done	438	357	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	fasttree_genes	done	231	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	caster_site	done	67	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r2	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	andi	done	9	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	cdmaws	done	56	1670	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	cvtree	done	2	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	fswm	done	24	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	sans	done	6	360	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	sans_tuned	done	5	239	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	skmer	done	4	114	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	iqtree_true	done	360	413	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	fasttree_genes	done	148	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	caster_site	done	37	22	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r3	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	andi	done	8	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	cdmaws	done	49	1670	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	cvtree	done	2	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	fswm	done	21	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	sans	done	5	350	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	sans_tuned	done	4	232	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	skmer	done	3	111	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	iqtree_true	done	338	389	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	fasttree_genes	done	142	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	caster_site	done	40	22	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r4	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r5	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	cdmaws	done	51	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	fswm	done	27	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	sans	done	6	354	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	sans_tuned	done	4	230	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	skmer	done	3	112	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	iqtree_true	done	309	363	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	fasttree_genes	done	172	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	caster_site	done	51	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r5	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r6	andi	done	7	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	cdmaws	done	55	1670	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	fswm	done	30	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	sans	done	5	342	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	sans_tuned	done	4	221	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	skmer	done	4	112	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	iqtree_true	done	221	289	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	fasttree_genes	done	206	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	caster_site	done	68	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r6	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	andi	done	8	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	cdmaws	done	54	1670	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	cvtree	done	2	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	fswm	done	23	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	sans	done	7	349	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	sans_tuned	done	5	226	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	skmer	done	4	112	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	iqtree_true	done	329	395	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	fasttree_genes	done	141	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	caster_site	done	32	22	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r7	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	andi	done	7	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	cdmaws	done	63	1670	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	fswm	done	36	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	sans	done	7	364	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	sans_tuned	done	5	238	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	skmer	done	4	111	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	iqtree_true	done	444	405	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	fasttree_genes	done	233	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	caster_site	done	78	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r8	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e1_rd020_r9	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	cdmaws	done	48	1668	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	fswm	done	29	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	sans	done	6	343	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	sans_tuned	done	4	223	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	skmer	done	4	112	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	iqtree_true	done	331	363	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	fasttree_genes	done	175	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	caster_site	done	47	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd020_r9	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	andi	done	5	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	cdmaws	done	44	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	fswm	done	31	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	sans	done	5	353	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	sans_tuned	done	4	229	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	skmer	done	3	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	iqtree_true	done	327	391	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	fasttree_genes	done	173	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	caster_site	done	44	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r1	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r10	andi	done	8	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	cdmaws	done	56	1670	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	fswm	done	28	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	sans	done	6	350	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	sans_tuned	done	5	236	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	skmer	done	4	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	iqtree_true	done	330	322	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	fasttree_genes	done	189	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	caster_site	done	78	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r10	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	andi	done	8	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	cdmaws	done	58	1670	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	fswm	done	37	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	phylonium	done	1	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	sans	done	6	370	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	sans_tuned	done	5	247	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	skmer	done	5	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	iqtree_true	done	404	360	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	fasttree_genes	done	248	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	caster_site	done	88	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r2	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	andi	done	8	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	cdmaws	done	59	1670	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	fswm	done	33	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	sans	done	6	333	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	sans_tuned	done	4	215	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	skmer	done	4	114	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	iqtree_true	done	315	356	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	fasttree_genes	done	190	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	caster_site	done	53	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r3	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	andi	done	7	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	cdmaws	done	52	1670	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	fswm	done	33	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	sans	done	5	316	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	sans_tuned	done	4	207	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	skmer	done	4	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	iqtree_true	done	237	264	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	fasttree_genes	done	187	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	caster_site	done	57	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r4	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r5	andi	done	6	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	cdmaws	done	45	1669	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	fswm	done	29	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	sans	done	5	347	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	sans_tuned	done	4	228	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	skmer	done	3	111	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	iqtree_true	done	367	391	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	fasttree_genes	done	177	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	caster_site	done	52	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r5	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r6	andi	done	6	203	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	cdmaws	done	51	1670	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	cvtree	done	2	30	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	fswm	done	31	523	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	mash	done	1	31	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	mashtree	done	1	35	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	phylonium	done	1	115	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	sans	done	6	340	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	sans_tuned	done	4	222	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	skmer	done	3	112	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	iqtree_true	done	329	357	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	fasttree_genes	done	175	8	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	caster_site	done	39	22	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	treeqmc	done	1	26	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r6	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6973P-C	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	andi	done	8	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	cdmaws	done	59	1670	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	fswm	done	41	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	phylonium	done	1	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	sans	done	6	370	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	sans_tuned	done	5	242	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	skmer	done	5	111	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	iqtree_true	done	503	427	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	fasttree_genes	done	250	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	caster_site	done	73	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r7	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e1_rd040_r8	andi	done	9	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	cdmaws	done	55	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	fswm	done	24	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	sans	done	7	396	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	sans_tuned	done	5	261	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	skmer	done	4	112	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	iqtree_true	done	880	513	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	fasttree_genes	done	176	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	caster_site	done	69	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r8	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	cdmaws	done	48	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	fswm	done	24	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	sans	done	6	386	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	sans_tuned	done	5	264	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	skmer	done	3	111	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	iqtree_true	done	353	392	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	fasttree_genes	done	173	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	caster_site	done	68	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e1_rd040_r9	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	andi	done	6	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	cdmaws	done	48	1667	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	cvtree	done	1	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	fswm	done	27	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	sans	done	5	303	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	sans_tuned	done	4	200	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	skmer	done	3	116	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	iqtree_true	done	589	475	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	fasttree_genes	done	152	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	caster_site	done	14	21	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r1	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	andi	done	7	203	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	cdmaws	done	58	1667	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	cvtree	done	2	31	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	fswm	done	42	523	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	mash	done	1	31	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	mashtree	done	1	35	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	phylonium	done	1	115	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	sans	done	6	318	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	sans_tuned	done	5	207	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	skmer	done	5	115	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	iqtree_true	done	909	526	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	fasttree_genes	done	303	8	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	caster_site	done	38	22	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	treeqmc	done	2	26	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r10	wtreeqmc	done	2	26	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	andi	done	8	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	cdmaws	done	64	1667	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	cvtree	done	2	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	fswm	done	40	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	sans	done	7	347	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	sans_tuned	done	5	217	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	skmer	done	5	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	iqtree_true	done	970	580	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	fasttree_genes	done	255	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	caster_site	done	38	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r2	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	andi	done	6	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	cdmaws	done	51	1668	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	fswm	done	38	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	sans	done	5	302	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	sans_tuned	done	4	194	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	skmer	done	4	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	iqtree_true	done	699	483	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	fasttree_genes	done	204	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	caster_site	done	26	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r3	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	andi	done	7	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	cdmaws	done	56	1667	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	fswm	done	48	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	phylonium	done	1	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	sans	done	6	293	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	sans_tuned	done	4	191	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	skmer	done	5	112	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	iqtree_true	done	634	465	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	fasttree_genes	done	260	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	caster_site	done	33	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r4	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	andi	done	5	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	cdmaws	done	45	1667	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	fswm	done	32	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	sans	done	5	315	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	sans_tuned	done	4	207	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	skmer	done	3	112	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	iqtree_true	done	762	505	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	fasttree_genes	done	185	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	caster_site	done	25	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r5	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	andi	done	6	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	cdmaws	done	47	1668	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	cvtree	done	2	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	fswm	done	29	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	sans	done	5	307	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	sans_tuned	done	4	201	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	skmer	done	4	112	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	iqtree_true	done	605	484	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	fasttree_genes	done	153	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	caster_site	done	13	22	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r6	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	andi	done	7	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	cdmaws	done	51	1668	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	cvtree	done	2	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	fswm	done	26	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	sans	done	6	338	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	sans_tuned	done	4	218	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	skmer	done	3	112	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	iqtree_true	done	744	559	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	fasttree_genes	done	148	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	caster_site	done	16	22	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r7	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	andi	done	8	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	cdmaws	done	63	1667	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	fswm	done	37	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	sans	done	7	352	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	sans_tuned	done	5	232	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	skmer	done	4	112	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	iqtree_true	done	1120	662	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	fasttree_genes	done	246	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	caster_site	done	41	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r8	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	cdmaws	done	50	1667	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	fswm	done	29	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	sans	done	6	342	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	sans_tuned	done	5	229	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	skmer	done	4	111	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	iqtree_true	done	885	594	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	fasttree_genes	done	193	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	caster_site	done	31	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrhw040_r9	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	andi	done	6	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	cdmaws	done	52	1667	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	fswm	done	39	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	sans	done	6	305	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	sans_tuned	done	4	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	skmer	done	4	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	iqtree_true	done	733	494	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	fasttree_genes	done	206	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	caster_site	done	25	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r1	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	andi	done	6	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	cdmaws	done	46	1667	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	fswm	done	30	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	sans	done	5	318	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	sans_tuned	done	4	205	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	skmer	done	4	111	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	iqtree_true	done	727	546	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	fasttree_genes	done	186	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	caster_site	done	30	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	treeqmc	done	2	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r10	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	andi	done	7	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	cdmaws	done	55	1668	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	fswm	done	33	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	sans	done	6	349	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	sans_tuned	done	4	219	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	skmer	done	4	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	iqtree_true	done	891	580	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	fasttree_genes	done	207	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	caster_site	done	35	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r2	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	andi	done	6	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	cdmaws	done	52	1668	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	fswm	done	37	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	sans	done	5	302	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	sans_tuned	done	4	194	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	skmer	done	4	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	iqtree_true	done	750	494	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	fasttree_genes	done	205	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	caster_site	done	25	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r3	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	andi	done	6	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	cdmaws	done	54	1667	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	fswm	done	37	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	sans	done	6	291	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	sans_tuned	done	4	191	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	skmer	done	4	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	iqtree_true	done	636	472	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	fasttree_genes	done	199	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	caster_site	done	28	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r4	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	andi	done	6	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	cdmaws	done	55	1667	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	fswm	done	48	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	phylonium	done	1	114	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	sans	done	6	316	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	sans_tuned	done	4	209	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	skmer	done	5	112	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	iqtree_true	done	822	557	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	fasttree_genes	done	262	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	caster_site	done	36	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r5	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	andi	done	7	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	cdmaws	done	54	1667	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	fswm	done	39	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	sans	done	6	305	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	sans_tuned	done	4	199	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	skmer	done	5	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	iqtree_true	done	722	474	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	fasttree_genes	done	205	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	caster_site	done	23	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r6	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	andi	done	8	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	cdmaws	done	59	1668	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	cvtree	done	2	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	fswm	done	32	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	sans	done	6	338	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	sans_tuned	done	5	219	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	skmer	done	4	112	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	iqtree_true	done	983	603	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	fasttree_genes	done	181	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	caster_site	done	20	22	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r7	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	andi	done	7	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	cdmaws	done	53	1667	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	fswm	done	31	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	sans	done	6	354	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	sans_tuned	done	4	233	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	skmer	done	4	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	iqtree_true	done	1040	666	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	fasttree_genes	done	206	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	caster_site	done	38	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r8	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	cdmaws	done	50	1667	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	fswm	done	29	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	sans	done	6	343	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	sans_tuned	done	4	230	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	skmer	done	4	113	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	iqtree_true	done	892	653	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	fasttree_genes	done	192	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	caster_site	done	31	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_gtrrd040_r9	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r1	andi	done	7	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	cdmaws	done	64	1670	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	fswm	done	41	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	sans	done	7	348	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	sans_tuned	done	5	231	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	skmer	done	5	116	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	iqtree_true	done	413	376	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	fasttree_genes	done	235	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	caster_site	done	58	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r1	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	andi	done	8	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	cdmaws	done	57	1670	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	fswm	done	29	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	phylonium	done	2	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	sans	done	6	350	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	sans_tuned	done	5	234	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	skmer	done	4	112	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	iqtree_true	done	280	293	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	fasttree_genes	done	190	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	caster_site	done	78	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r10	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	andi	done	8	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	cdmaws	done	54	1670	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	fswm	done	28	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	mashtree	done	1	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	sans	done	6	372	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	sans_tuned	done	4	246	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	skmer	done	4	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	iqtree_true	done	812	432	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	fasttree_genes	done	191	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	caster_site	done	75	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r2	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r3	andi	done	7	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	cdmaws	done	50	1669	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	cvtree	done	2	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	fswm	done	30	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	sans	done	6	331	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	sans_tuned	done	5	214	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	skmer	done	4	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	iqtree_true	done	238	268	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	fasttree_genes	done	171	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	caster_site	done	45	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r3	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r4	andi	done	8	203	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	cdmaws	done	56	1670	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	cvtree	done	2	30	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	fswm	done	33	523	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	mash	done	1	31	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	mashtree	done	2	35	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	phylonium	done	1	115	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	sans	done	6	315	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	sans_tuned	done	5	205	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	skmer	done	4	111	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	iqtree_true	done	552	335	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	fasttree_genes	done	187	8	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	caster_site	done	58	22	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	treeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r4	wtreeqmc	done	2	26	AMD EPYC 9V74 80-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	andi	done	7	203	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	cdmaws	done	56	1669	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	cvtree	done	2	30	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	fswm	done	43	523	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	mash	done	1	31	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	mashtree	done	2	35	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	phylonium	done	1	115	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	sans	done	6	348	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	sans_tuned	done	5	229	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	skmer	done	5	112	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	iqtree_true	done	428	378	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	fasttree_genes	done	248	8	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	caster_site	done	72	21	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	treeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r5	wtreeqmc	done	2	26	AMD EPYC 7763 64-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	andi	done	7	203	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	cdmaws	done	51	1669	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	cvtree	done	2	30	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	fswm	done	28	523	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	mash	done	1	31	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	mashtree	done	1	35	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	phylonium	done	1	115	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	sans	done	6	340	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	sans_tuned	done	5	223	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	skmer	done	4	112	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	iqtree_true	done	268	354	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	fasttree_genes	done	139	8	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	caster_site	done	26	22	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	treeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r6	wtreeqmc	done	1	26	AMD EPYC 9V45 96-Core Processor	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r7	andi	done	6	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	cdmaws	done	47	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	fswm	done	28	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	sans	done	6	370	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	sans_tuned	done	5	243	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	skmer	done	3	112	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	iqtree_true	done	424	438	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	fasttree_genes	done	178	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	caster_site	done	54	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r7	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r8	andi	done	9	203	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	cdmaws	done	64	1670	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	cvtree	done	2	30	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	fswm	done	31	523	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	mash	done	1	31	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	mashtree	done	1	35	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	phylonium	done	1	115	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	sans	done	7	394	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	sans_tuned	done	6	263	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	skmer	done	5	112	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	iqtree_true	done	1061	505	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	fasttree_genes	done	236	8	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	caster_site	done	90	22	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	treeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r8	wtreeqmc	done	2	26	INTEL(R) XEON(R) PLATINUM 8573C	4	15.6	ubuntu24 20261129.29.1
+e2_hw3x040_r9	andi	done	8	203	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	cdmaws	done	54	1670	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	cvtree	done	2	30	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	fswm	done	24	523	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	mash	done	1	31	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	mashtree	done	1	35	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	phylonium	done	1	115	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	sans	done	6	385	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	sans_tuned	done	5	265	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	skmer	done	3	112	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	iqtree_true	done	440	468	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	fasttree_genes	done	176	8	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	caster_site	done	69	22	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	treeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1
+e2_hw3x040_r9	wtreeqmc	done	1	26	Intel(R) Xeon(R) 6975P-C	4	15.3	ubuntu24 20261129.29.1

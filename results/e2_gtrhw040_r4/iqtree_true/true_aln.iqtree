@@ -1,0 +1,218 @@
+IQ-TREE 2.4.0 built Feb  7 2025
+
+Input file name: /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/simulated/e2_gtrhw040_r4/sequences.fasta
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 1
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 30 sequences with 1000000 nucleotide sites
+Number of constant sites: 724383 (= 72.4383% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 724383 (= 72.4383% of all sites)
+Number of parsimony informative sites: 190068
+Number of distinct site patterns: 68101
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+R3
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+GTR+F+R3        -4288021.520 8576181.040 +    0.131 8576181.050 +    0.131 8576996.310 +        1
+GTR+F+I+R3      -4288023.139 8576186.278 -  0.00951 8576186.288 -  0.00952 8577013.364 - 0.000198
+GTR+F+R4        -4288017.638 8576177.276 +    0.857 8576177.286 +    0.857 8577016.177 - 4.85e-05
+GTR+F+I+R4      -4288022.424 8576188.848 -  0.00263 8576188.859 -  0.00263 8577039.565 - 4.05e-10
+GTR+F+I+R2      -4288216.074 8576568.148 - 1.14e-85 8576568.157 - 1.14e-85 8577371.603 - 3.21e-82
+GTR+F+I+G4      -4288251.137 8576636.274 - 1.83e-100 8576636.283 - 1.83e-100 8577427.913 -  1.9e-94
+TVM+F+R3        -4288316.808 8576769.616 - 2.03e-129 8576769.625 - 2.03e-129 8577573.071 - 5.73e-126
+TIM2+F+R3       -4288571.234 8577276.468 - 1.76e-239 8577276.477 - 1.77e-239 8578068.107 - 1.83e-233
+GTR+F+R2        -4288620.835 8577375.670 - 5.07e-261 8577375.679 - 5.07e-261 8578167.309 - 5.26e-255
+TIM3+F+R3       -4288738.492 8577610.984 - 4.05e-312 8577610.993 - 4.05e-312 8578402.623 - 4.2e-306
+TPM2u+F+R3      -4288861.879 8577855.758 -        0 8577855.767 -        0 8578635.582 -        0
+TPM3u+F+R3      -4289039.179 8578210.358 -        0 8578210.367 -        0 8578990.182 -        0
+TIM+F+R3        -4289272.184 8578678.368 -        0 8578678.377 -        0 8579470.007 -        0
+TN+F+R3         -4289284.445 8578700.890 -        0 8578700.899 -        0 8579480.714 -        0
+GTR+F+G4        -4289419.546 8578971.092 -        0 8578971.101 -        0 8579750.916 -        0
+K3Pu+F+R3       -4289568.630 8579269.260 -        0 8579269.269 -        0 8580049.084 -        0
+HKY+F+R3        -4289581.907 8579293.814 -        0 8579293.823 -        0 8580061.822 -        0
+SYM+R3          -4291970.173 8584072.346 -        0 8584072.355 -        0 8584852.170 -        0
+TIM2e+R3        -4292040.446 8584208.892 -        0 8584208.900 -        0 8584965.085 -        0
+TIM3e+R3        -4292100.082 8584328.164 -        0 8584328.172 -        0 8585084.357 -        0
+TNe+R3          -4292166.963 8584459.926 -        0 8584459.934 -        0 8585204.303 -        0
+TIMe+R3         -4292164.466 8584456.932 -        0 8584456.940 -        0 8585213.125 -        0
+TVMe+R3         -4292287.862 8584705.724 -        0 8584705.733 -        0 8585473.732 -        0
+TPM2+R3         -4292360.308 8584846.616 -        0 8584846.624 -        0 8585590.993 -        0
+TPM3+R3         -4292413.307 8584952.614 -        0 8584952.622 -        0 8585696.991 -        0
+K2P+R3          -4292484.292 8585092.584 -        0 8585092.592 -        0 8585825.146 -        0
+K3P+R3          -4292480.780 8585087.560 -        0 8585087.568 -        0 8585831.937 -        0
+GTR+F+I         -4295158.617 8590449.234 -        0 8590449.243 -        0 8591229.058 -        0
+F81+F+R3        -4407774.474 8815676.948 -        0 8815676.956 -        0 8816433.141 -        0
+JC+R3           -4409841.184 8819804.368 -        0 8819804.376 -        0 8820525.114 -        0
+GTR+F           -4417480.294 8835090.588 -        0 8835090.597 -        0 8835858.596 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+R3
+
+Rate parameter R:
+
+  A-C: 0.9746
+  A-G: 3.9759
+  A-T: 0.7991
+  C-G: 1.1796
+  C-T: 4.4196
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.27
+  pi(C) = 0.2306
+  pi(G) = 0.2293
+  pi(T) = 0.2701
+
+Rate matrix Q:
+
+  A   -0.8843    0.1469    0.5962    0.1412
+  C     0.172     -1.13    0.1769    0.7807
+  G    0.7018    0.1778    -1.056    0.1766
+  T    0.1411    0.6662      0.15   -0.9573
+
+Model of rate heterogeneity: FreeRate with 3 categories
+Site proportion and rates:  (0.5677,0.0376) (0.3106,1.315) (0.1217,4.686)
+
+ Category  Relative_rate  Proportion
+  1         0.0376         0.5677
+  2         1.315          0.3106
+  3         4.686          0.1217
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -4288015.7360 (s.e. 4813.0948)
+Unconstrained log-likelihood (without tree): -3962104.8481
+Number of free parameters (#branches + #model parameters): 69
+Akaike information criterion (AIC) score: 8576169.4719
+Corrected Akaike information criterion (AICc) score: 8576169.4816
+Bayesian information criterion (BIC) score: 8576984.7422
+
+Total tree length (sum of branch lengths): 0.5265
+Sum of internal branch lengths: 0.2391 (45.4088% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'T1' is drawn at root
+
++--T1
+|
+|                                      +-----------------------T2
+|                                   +--|
+|                                   |  +--T17
+|                     +-------------|
+|                     |             |    +--T12
+|                     |             +----|
+|                     |                  +---T22
+|                  +--|
+|                  |  +--T4
+|           +------|
+|           |      |    +------T3
+|           |      +----|
+|           |           |  +---T5
+|           |           +--|
+|           |              |                +--T6
+|           |              |             +--|
+|           |              |             |  +--T19
+|           |              |        +----|
+|           |              |        |    |          +--T14
+|           |              |        |    |     +----|
+|           |              |        |    |     |    +--T29
+|           |              |        |    |  +--|
+|           |              |        |    |  |  +--T18
+|           |              |        |    +--|
+|           |              |        |       |       +--T16
+|           |              |        |       +-------|
+|           |              |        |               +-----T20
+|           |              |  +-----|
+|           |              |  |     +---T10
+|           |              +--|
+|           |                 |     +--T8
+|           |                 |  +--|
+|           |                 |  |  |  +--T25
+|           |                 |  |  +--|
+|           |                 |  |     |     +--T26
+|           |                 |  |     +-----|
+|           |                 |  |           +--T30
+|           |                 +--|
+|           |                    +--T15
+|     +-----|
+|     |     |                 +----------------------T27
+|     |     |          +------|
+|     |     |          |      |  +--T21
+|     |     |          |      +--|
+|     |     |          |         +-------------T24
+|     |     |   +------|
+|     |     |   |      +--T23
+|     |     +---|
+|     |         |  +-----T7
+|     |         +--|
+|     |            +--T28
+|  +--|
+|  |  +--T9
++--|
+|  +----T11
+|
++----T13
+
+Tree in newick format:
+
+(T1:0.0028464229,(((((((T2:0.0496830354,T17:0.0012447597):0.0027734862,(T12:0.0015547133,T22:0.0086462166):0.0121486844):0.0297713857,T4:0.0076322225):0.0072865790,(T3:0.0157411242,(T5:0.0092041598,((((T6:0.0014115390,T19:0.0020876043):0.0038432939,(((T14:0.0029799731,T29:0.0045201308):0.0123215032,T18:0.0073772260):0.0031528783,(T16:0.0075769461,T20:0.0128743488):0.0166619978):0.0020424592):0.0122088073,T10:0.0096728540):0.0135729908,((T8:0.0040594090,(T25:0.0010739410,(T26:0.0026640635,T30:0.0015670290):0.0135720581):0.0016482378):0.0018394146,T15:0.0023586244):0.0014873365):0.0046004724):0.0019271559):0.0116133586):0.0145027892,(((T27:0.0492362642,(T21:0.0051141485,T24:0.0309179397):0.0071917462):0.0156176871,T23:0.0023994700):0.0158025734,(T7:0.0141857401,T28:0.0012350047):0.0032870926):0.0100846131):0.0139740368,T9:0.0048542498):0.0042097248,T11:0.0114718727):0.0019321557,T13:0.0112285450);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t true_aln.treefile -m "GTR{0.974553,3.97587,0.799131,1.17957,4.41955}+F{0.269953,0.230553,0.229348,0.270146}+R3{0.567706,0.0375991,0.310597,1.31496,0.121697,4.68568}" --length 1000000
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/simulated/e2_gtrhw040_r4/sequences.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/runner/work/alignment-free-hgt-benchmark/alignment-free-hgt-benchmark/data/raw/simulated/e2_gtrhw040_r4/sequences.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec 26 16:17:19 2026
+Total CPU time used: 2400.4524 seconds (0h:40m:0s)
+Total wall-clock time used: 631.86826 seconds (0h:10m:31s)
+
