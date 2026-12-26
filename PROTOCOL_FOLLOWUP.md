@@ -119,4 +119,18 @@ The analysis code is `analysis/followup.py`. It is committed with this protocol.
 
 ## Amendments
 
-None.
+### Amendment 1 (26 December 2026; before any method ran on the new datasets)
+
+**What had been done or seen when this was written.** The 70 datasets were made after the
+registration was public, and their hashes were committed (750c2c3). The first cloud run
+(51937250526) stopped while the tools were being built. The server of JolyTree and of its helper
+REQ (gitlab.pasteur.fr) was closed for maintenance. The step that runs the methods was skipped in
+every job, so no method has run on the new datasets and no result exists. The run was cancelled.
+
+1. **Building the tools.** Each group of cloud jobs (Peafowl; Multi-SpaM; all other tools with the
+   references) now builds only the programs it needs. A download is tried four times. A stored
+   copy of a program's repository, if there is one in `bench/tools/sources/`, is used first.
+2. **Starting the runs.** The workflow can be started for chosen groups. The groups that do not
+   need the closed server can then run first.
+
+The datasets, methods, versions, commits, commands, settings, limits and analyses do not change.
